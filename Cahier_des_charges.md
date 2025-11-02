@@ -51,3 +51,6 @@ Encodage simple sur une page sans devoir se connceter sur un réseau
 
 ## 10. Annexes
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
+
+### Schéma UML
+![alt text](image.png)

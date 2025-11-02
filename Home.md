@@ -37,6 +37,7 @@
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 *Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y  un bouton "partager en haut à gauche de la page de chat qui permet de télécharger la conversation.*  
 → *[Échange avec le bot](./Echange_Bot.md)*
+Echange avec le chatbot : https://chatgpt.com/share/6907b2a7-61f4-8008-9160-3c8490b91304
 
 ---
 
