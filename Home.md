@@ -9,7 +9,7 @@
 | :----------: | :-------------: | :-----------------: |
 | Cyril | Lamand | Crocrodile03 |
 | Gaylor | Lamand | Zarkrun |
-| Jiale | Wu | Panda |
+| Jiale | Wu | Panda05782 |
 | Timothy | Truong | Bistouflere |
 ### Sujet du groupe
 > *Décrire brièvement le sujet du projet.*
