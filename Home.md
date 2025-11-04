@@ -10,7 +10,7 @@
 | Cyril | Lamand | Crocrodile03 |
 | Gaylor | Lamand | Zarkrun |
 | Jiale | Wu | Panda |
-| Timothy | ... | Bistouflere |
+| Timothy | Truong | Bistouflere |
 ### Sujet du groupe
 > *Décrire brièvement le sujet du projet.*
 
