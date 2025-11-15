@@ -3,10 +3,14 @@
 ## 1. Contexte et définition du problème
 *Décrire le client ou l'utilisateur, son activité, le problème à résoudre et l'environnement du projet.*
 
-Le client est un gérant de parking qui travail seul et aimerait informatiser son parking. Il a l'habitude de travailler sur papier mais cela devient compliqué pour lui.
+Le client est un gérant de parking qui travail seul et aimerait informatiser son parking pour simplifier l'enregistrement des clients du parking. Il a l'habitude de travailler sur papier mais cela devient compliqué pour lui car l'utilisation du papier peut entrainer des problèmes sur l'historique des clients ou bien les papiers qui se collent l'un sur l'autre à cause du temps.
 
 ## 2. Objectifs du projet
 *Lister les objectifs principaux et secondaires, ainsi que les bénéfices attendus.*
+
+-Les objectifs principaux de ce projet est de faire un système qui enregistre la plaque des voitures qui vont dans le parking, chronométrer le temps de stationnement, payer selon le temps de stationnement et un système pour les abonnements.
+
+-Les objectifs secondaires sont les demandes en plus par le client comme prévenir les conducteurs quand le parking est complet, avoir les données des abonnés pour les contacter en cas de soucis et montrer les places spéciaux (pour voitures électriques ou des pesonnes handicapées).  
 
 ## 3. Périmètre et limites
 *Préciser ce qui est inclus et exclu du projet, ainsi que les utilisateurs concernés.*
@@ -30,16 +34,18 @@ Nous utiliserons du Python 3.14 avec une base de donnée MYSQL mariaDB.
 
 Interface sur une seule page, pas de connection à internet. *"Je clique, je note et c'est enregistré"*
 
-Le budjet est de 6 000 euros et il faut que ce soit fini pour la saison d'été.
+Le budjet est entre 5 000 et 6 000 euros et il faut que ce soit fini pour la saison d'été.
 le mvp doit être viable pour dans deux mois et le projet testable dans 4 mois.
 
 ## 6. Données, stockage et intégration
 *Décrire les types de données, formats (CSV, JSON, base de données) et éventuelles intégrations externes.*
 Une base de donnée avec du json pour récupérer les données.
+
 ## 7. Livrables et échéances
 *Lister les livrables attendus (code, documentation, rapport, démo) et les jalons du projet.*
 Mvp pour dans deux mois (Janvier)
 Demo dans 4 mois (Mars)
+
 ## 8. Critères de validation / acceptation
 *Préciser les critères permettant de juger le projet terminé et conforme.  
 Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoins.*
