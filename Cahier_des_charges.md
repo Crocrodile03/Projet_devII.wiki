@@ -59,4 +59,5 @@ Encodage simple sur une page sans devoir se connceter sur un réseau
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
 
 ### Schéma UML
-![alt text](image.png)
+<img width="1221" height="754" alt="Screenshot_3" src="https://github.com/user-attachments/assets/d0eff10c-cd66-4c81-af48-959992332b2c" />
+
