@@ -7,6 +7,7 @@ Le client est un gérant de parking qui travail seul et aimerait informatiser so
 
 ## 2. Objectifs du projet
 *Lister les objectifs principaux et secondaires, ainsi que les bénéfices attendus.*
+L'objectif de ce projet s'est de simplifier l'enregistrement des clients du parking. Il travaille sur papier qui cause plusieurs problèmes comme l'historique, les temps pluvieux
 
 -Les objectifs principaux de ce projet est de faire un système qui enregistre la plaque des voitures qui vont dans le parking, chronométrer le temps de stationnement, payer selon le temps de stationnement et un système pour les abonnements.
 
@@ -30,14 +31,15 @@ Savoir combien et quel place handicapée, d'abonné et électique sont-prises
 *Spécifier le langage (ex. Python ≥ 3.10), les outils imposés, les performances attendues,  
 et les contraintes de temps, budget ou maintenance.*
 
-Nous utiliserons du Python 3.14 avec une base de donnée MYSQL mariaDB.
+(Nous utiliserons du Python 3.14 avec une base de donnée MYSQL mariaDB.)
 
 Interface sur une seule page, pas de connection à internet. *"Je clique, je note et c'est enregistré"*
 
-Le budjet est entre 5 000 et 6 000 euros et il faut que ce soit fini pour la saison d'été.
+Le budget est entre 5 000 et 6 000 euros et il faut que ce soit fini pour la saison d'été.
 le mvp doit être viable pour dans deux mois et le projet testable dans 4 mois.
+(ajouter peut-être est ce que c'est assez, à faire des recherche)
 
-## 6. Données, stockage et intégration
+## 6. Données, stockage et intégration (pas besoin pour l'instant)
 *Décrire les types de données, formats (CSV, JSON, base de données) et éventuelles intégrations externes.*
 Une base de donnée avec du json pour récupérer les données.
 
@@ -51,6 +53,9 @@ Demo dans 4 mois (Mars)
 Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoins.*
 
 Encodage simple sur une page sans devoir se connceter sur un réseau
+
+###Situation
+La voiture vienne, sa plaque est enregistrer sur le system. Quand la voiture parte, le montant est calculer et la personne paie au moment ou elle sort
 
 ## 9. Ressources et responsabilités
 *Indiquer qui fait quoi, quels outils sont utilisés et les ressources disponibles (temps, matériel, etc.).*
