@@ -7,6 +7,7 @@ Le client est un gérant de parking qui travail seul et aimerait informatiser so
 
 ## 2. Objectifs du projet
 *Lister les objectifs principaux et secondaires, ainsi que les bénéfices attendus.*
+
 L'objectif de ce projet s'est de simplifier l'enregistrement des clients du parking. Il travaille sur papier qui cause plusieurs problèmes comme l'historique, les temps pluvieux
 
 -Les objectifs principaux de ce projet est de faire un système qui enregistre la plaque des voitures qui vont dans le parking, chronométrer le temps de stationnement, payer selon le temps de stationnement et un système pour les abonnements.
