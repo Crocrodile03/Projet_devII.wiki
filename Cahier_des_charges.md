@@ -54,8 +54,14 @@ Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoin
 
 Encodage simple sur une page sans devoir se connceter sur un réseau
 
-###Situation
-La voiture vienne, sa plaque est enregistrer sur le system. Quand la voiture parte, le montant est calculer et la personne paie au moment ou elle sort
+### Situation
+La voiture vienne au parking, sa plaque est enregistrer sur le system. Quand la voiture parte, le montant est calculer et la personne paie au moment où elle sort.
+
+La voiture vienne au parking, la voiture n'est pas accepté car le parking est complet alors il doit attendre ou repart en attendant une place si libère.
+
+Une voiture d'abonné vient, entre dans le parking. Trouve la place réservé pour lui et repart quand elle veut.
+
+La voiture vienne au parking, sa plaque est enregistrer sur le system. La voiture est toujours au parking après 24h alors le client est averti pour repartir.
 
 ## 9. Ressources et responsabilités
 *Indiquer qui fait quoi, quels outils sont utilisés et les ressources disponibles (temps, matériel, etc.).*
