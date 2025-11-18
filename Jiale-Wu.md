@@ -4,14 +4,20 @@
 
 ## Nom de l’étudiant
 *Nom, prénom à compléter*
-
+Wu Jiale
 ---
 
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Quelles parties du cahier des charges avez-vous rédigées ?*  
+*Quelles parties du cahier des charges avez-vous rédigées ?* 
+
+Je me suis charger du review, compléter et détailler le CDC.
+
 *Les avez-vous relues, complétées et corrigées ?*  
+
+Oui, pendant la vérification de la prof lors du cours de 17/11/25. J'ai relu et corriger certains partie.
+
 *(Contenu et qualité suffisants.)*
 
 ---
@@ -19,7 +25,10 @@
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
+*À quelles parties du diagramme de classes avez-vous collaboré ?* 
+
+La partie Diagramme UML je n'ai pas grandement participer. Nous avons eu un réunion le 15/11/2025, Timothy et Cyril se sont charger principalement de l'UML. J'étais plus en secondaire
+
 *(Contenu et qualité suffisants.)*
 
 ---
