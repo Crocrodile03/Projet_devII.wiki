@@ -16,7 +16,7 @@ Je me suis charger du review, compléter et détailler le CDC.
 
 *Les avez-vous relues, complétées et corrigées ?*  
 
-Oui, pendant la vérification de la prof lors du cours de 17/11/25. J'ai relu et corriger certains partie.
+Oui, pendant la vérification de la prof lors du cours de 17/11/25. J'ai relu et corriger certains partie (il aura d'autres changement dans le CDC).
 
 *(Contenu et qualité suffisants.)*
 
