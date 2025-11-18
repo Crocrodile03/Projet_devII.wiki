@@ -3,7 +3,6 @@
 ---
 
 ## Nom de l’étudiant
-*Nom, prénom à compléter*
 Wu Jiale
 ---
 
