@@ -31,11 +31,17 @@ Savoir combien et quel place handicapée, d'abonné et électique sont-prises
 Les fonctionnalités :
 
 -Calculer la durée de la voiture garer dans le parking
+
 -La voiture de l'abonné
+
 -Encodages des voitures
+
 -Gérer le nombre de place et leurs types
+
 -Quand la voiture est partie et combien la personne doit payer
+
 -Que se passe-t-il quand la voiture dépasse le temps autorisé à rester dans le parking
+
 
 ## 5. Contraintes techniques et autres
 *Spécifier le langage (ex. Python ≥ 3.10), les outils imposés, les performances attendues,  
