@@ -16,6 +16,7 @@ Je me suis charger du review, compléter et détailler le CDC.
 *Les avez-vous relues, complétées et corrigées ?*  
 
 Oui, pendant la vérification de la prof lors du cours de 17/11/25. J'ai relu et corriger certains partie (il aura d'autres changement dans le CDC).
+23/11/2025, j'ai amener plusieurs changement et améliorations dans le CDC.
 
 *(Contenu et qualité suffisants.)*
 
@@ -26,7 +27,7 @@ Oui, pendant la vérification de la prof lors du cours de 17/11/25. J'ai relu et
 ### 2. Séance 1 — Diagramme UML
 *À quelles parties du diagramme de classes avez-vous collaboré ?* 
 
-La partie Diagramme UML je n'ai pas grandement participer. Nous avons eu un réunion le 15/11/2025, Timothy et Cyril se sont charger principalement de l'UML. J'étais plus en secondaire
+La partie Diagramme UML je n'ai pas grandement participer. Nous avons eu un réunion le 15/11/2025, Timothy et Cyril se sont charger principalement de l'UML. J'étais plus en secondaire.
 
 *(Contenu et qualité suffisants.)*
 
@@ -111,4 +112,4 @@ La partie Diagramme UML je n'ai pas grandement participer. Nous avons eu un réu
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : 23/11/25*
