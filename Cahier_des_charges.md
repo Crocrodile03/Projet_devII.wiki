@@ -17,7 +17,7 @@ L'objectif de ce projet s'est de simplifier l'enregistrement des clients du park
 ## 3. Périmètre et limites
 *Préciser ce qui est inclus et exclu du projet, ainsi que les utilisateurs concernés.*
 
-Il faut uniquement gérer les places des clients et pas des employés.
+Il faut uniquement gérer les places des clients et pas des employés. Le client voudrai juste un system très simple qui n'a pas besoin de réseau, quelque chose comme excel. 
 
 ## 4. Fonctionnalités attendues
 *Lister les fonctions principales (obligatoires) et secondaires (optionnelles).  
