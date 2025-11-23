@@ -28,6 +28,15 @@ Encodage des voitures des clients avec leur plaque. (visible sur la page et enco
 Encodage des voitures des abonnés avec leur plaque et leur nom, prénom et contact
 Savoir combien et quel place handicapée, d'abonné et électique sont-prises
 
+Les fonctionnalités :
+
+-Calculer la durée de la voiture garer dans le parking
+-La voiture de l'abonné
+-Encodages des voitures
+-Gérer le nombre de place et leurs types
+-Quand la voiture est partie et combien la personne doit payer
+-Que se passe-t-il quand la voiture dépasse le temps autorisé à rester dans le parking
+
 ## 5. Contraintes techniques et autres
 *Spécifier le langage (ex. Python ≥ 3.10), les outils imposés, les performances attendues,  
 et les contraintes de temps, budget ou maintenance.*
@@ -39,6 +48,8 @@ Il faut juste une interface avec très simple qui n'a pas besoin de réseau pour
 Le budget est entre 5 000 et 6 000 euros et il faut que ce soit fini pour la saison d'été.
 le mvp doit être viable pour dans deux mois et le projet testable dans 4 mois.
 (ajouter peut-être est ce que c'est assez, à faire des recherche)
+
+Suite à des recherches, un développeur indépendant junior peut avoir 300-400€ par jour. Un développeur travail en moyenne +- 7-8h par jour (+-50h par semaine). Le client nous donne 5000-6000€, ceux qui fait 1500€ par personne pour les 4 mois de deadline, ceux qui fait un peu trop peu pour des développeur junior indépendant. Mais ceux budget varie aussi avec le temps de travail réel des développeur, si chaque membre du groupe à travailler de 15-30h pour le projet, ça fait 50-100€ par personne(budget assez et raisonnable). Si le travail pour ce projet dépasse les 30h, alors le prix sera en dessous de la moyenne.
 
 ## 6. Données, stockage et intégration (pas besoin pour l'instant)
 *Décrire les types de données, formats (CSV, JSON, base de données) et éventuelles intégrations externes.*
@@ -66,6 +77,12 @@ La voiture vienne au parking, sa plaque est enregistrer sur le system. La voitur
 
 ## 9. Ressources et responsabilités
 *Indiquer qui fait quoi, quels outils sont utilisés et les ressources disponibles (temps, matériel, etc.).*
+
+Les 4 membres du groupe ont tous travailler dans chaque partie :
+-Timothy et Cyril sont primaires dans le codage, Jiale et Gaylor sont secondaire. 
+-Cyril et Jiale sont primaire dans le wiki, le review est fait par Gaylor et Timothy.
+-Les Epics et les US sont fait par Cyril et Gaylor.
+-Tous les membres sont des reviewers de code fait pas les autres.
 
 ## 10. Annexes
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
