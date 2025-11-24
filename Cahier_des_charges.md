@@ -3,7 +3,7 @@
 ## 1. Contexte et définition du problème
 *Décrire le client ou l'utilisateur, son activité, le problème à résoudre et l'environnement du projet.*
 
-Le client est un gérant de parking qui travail seul et aimerait informatiser son parking pour simplifier l'enregistrement des clients du parking. Il a l'habitude de travailler sur papier mais cela devient compliqué pour lui car l'utilisation du papier peut entrainer des problèmes sur l'historique des clients ou bien les papiers qui se collent l'un sur l'autre à cause du temps.
+Le client, Mr Antoine Stationneur, est un gérant de parking qui travail seul et aimerait informatiser la gestion de son parking pour simplifier l'enregistrement des clients lors de leur arrivée et départ du parking. Il a l'habitude de travailler sur papier mais ce système devient compliqué pour lui car l'utilisation du papier peut entrainer des problèmes sur l'historique des clients ou bien les papiers qui se collent l'un sur l'autre à cause du temps.
 
 ## 2. Objectifs du projet
 *Lister les objectifs principaux et secondaires, ainsi que les bénéfices attendus.*
