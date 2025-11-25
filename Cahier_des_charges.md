@@ -106,5 +106,6 @@ Les 4 membres du groupe ont tous travailler dans chaque partie :
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
 
 ### Schéma UML
-<img width="1221" height="754" alt="Screenshot_3" src="https://github.com/user-attachments/assets/d0eff10c-cd66-4c81-af48-959992332b2c" />
+[Diagramme sans nom.drawio](https://github.com/user-attachments/files/23749455/Diagramme.sans.nom.drawio)
+
 
