@@ -8,6 +8,8 @@ Le client, Mr Antoine Stationneur, est un gérant de parking qui travail seul et
 ## 2. Objectifs du projet
 *Lister les objectifs principaux et secondaires, ainsi que les bénéfices attendus.*
 
+(remarque de prof, détailler le but de ce projet et dans qu'elle situation)
+
 L'objectif de ce projet s'est de simplifier l'enregistrement des clients du parking. Car les travailleurs travaillent sur papier qui cause plusieurs problèmes comme l'historique(souvent des difficultés à retrouver les plaques), les temps pluvieux (les papiers collés et le bic qui ne fonctionne pas).
 
 -Les objectifs principaux de ce projet est de faire un système qui enregistre la plaque des voitures qui vont dans le parking, chronométrer le temps de stationnement, payer selon le temps de stationnement et un système pour les abonnements.
@@ -23,6 +25,8 @@ Il faut uniquement gérer les places des clients et pas des employés. Le client
 *Lister les fonctions principales (obligatoires) et secondaires (optionnelles).  
 Pour chaque fonction, décrire brièvement l'utilisateur concerné et le résultat attendu.  
 Si pertinent, des maquettes peuvent aider.*
+
+(remarque de prof : dire quelles sont les fonctions utiliser et donner les détails de ce qu'ils font)
 
 Encodage des voitures des clients avec leur plaque. (visible sur la page et encodée sur la base de donnée)
 Encodage des voitures des abonnés avec leur plaque et leur nom, prénom et contact
@@ -47,6 +51,8 @@ Les fonctionnalités :
 *Spécifier le langage (ex. Python ≥ 3.10), les outils imposés, les performances attendues,  
 et les contraintes de temps, budget ou maintenance.*
 
+(remarque de prof : détailler la contrainte de ce projet. Et d'ajouter une petite recherche pour voir si dans un vrai demande, est-ce que le budget est assez pour 4 personnes selon l'heures de travail)
+
 (Nous utiliserons du Python 3.14 avec une base de donnée MYSQL mariaDB.)
 
 Il faut juste une interface avec très simple qui n'a pas besoin de réseau pour faire un système similaire à excel. *"Je clique, je note et c'est enregistré"*. Il n'y a pas besoin d'avoir un serveur pour les donnés car il faut juste enregistrer la plaque des voitures sauf pour les abonnés où le nom, prénom, mail(?) sont demandés. Le système doit être très simple juste pour enregistrer la voiture, un historique facile à trouver et calculer le paiement en heure.
@@ -69,6 +75,8 @@ Demo dans 4 mois (Mars)
 ## 8. Critères de validation / acceptation
 *Préciser les critères permettant de juger le projet terminé et conforme.  
 Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoins.*
+
+(remarque de prof : mettre des différents situation et dire que ce passe-t-il dans ce cas)
 
 Encodage simple sur une page sans devoir se connceter sur un réseau
 
