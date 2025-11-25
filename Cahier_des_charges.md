@@ -106,7 +106,8 @@ Les 4 membres du groupe ont tous travailler dans chaque partie :
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
 
 ### Schéma UML
-<img width="671" height="471" alt="DEVUML" src="https://github.com/user-attachments/assets/6edbfba8-415b-467a-8b28-cc80c08bad95" />
+
+<img width="990" height="679" alt="Screenshot_4" src="https://github.com/user-attachments/assets/84072070-c5ff-4146-8c9d-d204872cf235" />
 
 
 
