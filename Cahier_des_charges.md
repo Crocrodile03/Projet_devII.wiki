@@ -8,7 +8,7 @@ Le client, Mr Antoine Stationneur, est un gérant de parking qui travail seul et
 ## 2. Objectifs du projet
 *Lister les objectifs principaux et secondaires, ainsi que les bénéfices attendus.*
 
-(remarque de prof, détailler le but de ce projet et dans qu'elle situation)
+(remarque de prof, détailler le but de ce projet et dans quelle situation)
 
 L'objectif de ce projet s'est de simplifier l'enregistrement des clients du parking. Car les travailleurs travaillent sur papier qui cause plusieurs problèmes comme l'historique(souvent des difficultés à retrouver les plaques), les temps pluvieux (les papiers collés et le bic qui ne fonctionne pas).
 
