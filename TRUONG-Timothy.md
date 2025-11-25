@@ -3,7 +3,7 @@
 ---
 
 ## Nom de l’étudiant
-*Nom, prénom à compléter*
+TRUONG Timothy
 
 ---
 
@@ -11,7 +11,13 @@
 
 ### 1. Séance 1 — Cahier des charges
 *Quelles parties du cahier des charges avez-vous rédigées ?*  
+
+Je n'ai pas rédiger le cahier des charges.
+
 *Les avez-vous relues, complétées et corrigées ?*  
+
+Je l'ai entièrement relus et apporté quelques modifications de syntaxe.
+
 *(Contenu et qualité suffisants.)*
 
 ---
@@ -20,6 +26,9 @@
 
 ### 2. Séance 1 — Diagramme UML
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
+
+Le groupe dans son entièreté à collaboré pour la réalisation du diagramme UML.
+
 *(Contenu et qualité suffisants.)*
 
 ---
