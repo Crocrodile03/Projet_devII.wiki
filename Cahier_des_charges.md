@@ -85,10 +85,14 @@ La voiture vienne au parking, sa plaque est enregistrer sur le system. La voitur
 *Indiquer qui fait quoi, quels outils sont utilisés et les ressources disponibles (temps, matériel, etc.).*
 
 Les 4 membres du groupe ont tous travailler dans chaque partie :
+
 -Timothy et Cyril sont primaires dans le codage, Jiale et Gaylor sont secondaire. 
+
 -Cyril et Jiale sont primaire dans le wiki, le review est fait par Gaylor et Timothy.
+
 -Les Epics et les US sont fait par Cyril et Gaylor.
--Tous les membres sont des reviewers de code fait pas les autres.
+
+-Tous les membres sont des reviewers de code fait par les autres.
 
 ## 10. Annexes
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
