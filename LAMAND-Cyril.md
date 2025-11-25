@@ -10,7 +10,8 @@ Lamand Cyril
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Quelles parties du cahier des charges avez-vous rédigées ?*  
+*Quelles parties du cahier des charges avez-vous rédigées ?*
+J'ai rédigé le premier jet du cahier des charges. 
 *Les avez-vous relues, complétées et corrigées ?*  
 *(Contenu et qualité suffisants.)*
 
@@ -19,7 +20,8 @@ Lamand Cyril
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
+*À quelles parties du diagramme de classes avez-vous collaboré ?*
+Nous avons tous travaillé de manière équitable sur le diagramme. Cela c'est fait plusieurs discussions. Nous avons aussi dû faire le changer en cours de route parce que nous avons décider de code un peu différement
 *(Contenu et qualité suffisants.)*
 
 ---
@@ -27,7 +29,7 @@ Lamand Cyril
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-*Principes orienté-objet : définir, instancier et utiliser.*  
+*Principes orienté-objet : définir, instancier et utiliser.*
 *→ Ajouter le lien GitHub correspondant.*
 
 ### 4. Séance 2 — @property
@@ -66,7 +68,7 @@ Lamand Cyril
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  
+- *en pratique*
 - *dans l’organisation*
 
 ### 10. Séance 3 — Git
