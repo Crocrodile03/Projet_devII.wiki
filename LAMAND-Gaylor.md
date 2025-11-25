@@ -22,6 +22,8 @@ Lamand Gaylor
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 *(Contenu et qualité suffisants.)*
 
+L'ensemble du groupe a collaboré sur le diagramme UML
+
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
