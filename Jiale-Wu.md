@@ -38,13 +38,17 @@ Après avoir fait le MVP, le groupe décide de changer l'UML pour que celui-ci s
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
 Pour la partie base OO je me suis chargé de faire la classe Vehicule 
+
+*→ Ajouter le lien GitHub correspondant.*
+https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
 Dans la classe Vehicle j'ai utilisé @property et @setter afin de pouvoir sécuriser les attributs et valider les valeurs.
+
+*→ Ajouter le lien GitHub correspondant.*
+https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
