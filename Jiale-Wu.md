@@ -28,6 +28,7 @@ Oui, pendant la vérification de la prof lors du cours de 17/11/25. J'ai relu et
 *À quelles parties du diagramme de classes avez-vous collaboré ?* 
 
 La partie Diagramme UML je n'ai pas grandement participer. Nous avons eu un réunion le 15/11/2025, Timothy et Cyril se sont charger principalement de l'UML. J'étais plus en secondaire.
+Après avoir fait le mvp, le groupe décide de changer l'UML pour que celui-ci soit plus adapter par rapport au code.
 
 *(Contenu et qualité suffisants.)*
 
