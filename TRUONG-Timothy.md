@@ -39,13 +39,25 @@ Le groupe dans son entièreté à collaboré pour la réalisation du diagramme U
 *Principes orienté-objet : définir, instancier et utiliser.*  
 *→ Ajouter le lien GitHub correspondant.*
 
+Définir : 
+<img width="884" height="260" alt="classVehicule" src="https://github.com/user-attachments/assets/3910dab4-bf2e-46c8-a7c8-f50d3f118047" />
+
+Utiliser : 
+<img width="926" height="419" alt="vehicule_leaves" src="https://github.com/user-attachments/assets/d4627634-caf8-4cbf-84d6-9038bc69eb8b" />
+
+
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *→ Ajouter le lien GitHub correspondant.*
+<img width="355" height="369" alt="getter_setter" src="https://github.com/user-attachments/assets/2445441c-dfc4-4f0a-b739-e84a1e415738" />
+
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
+*→ Ajouter le lien GitHub co
+<img width="1407" height="251" alt="find_vehicule_by_type" src="https://github.com/user-attachments/assets/cca561a8-9499-4107-bb23-b4426e112534" />
+rrespondant.*
+
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
