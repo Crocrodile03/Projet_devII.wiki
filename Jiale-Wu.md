@@ -16,7 +16,7 @@ Je me suis charger du review, compléter et détailler le CDC.
 *Les avez-vous relues, complétées et corrigées ?*  
 
 Oui, pendant la vérification de la prof lors du cours de 17/11/25. J'ai relu et corriger certains partie (il aura d'autres changement dans le CDC).
-23/11/2025, j'ai amener plusieurs changement et améliorations dans le CDC.
+23/11/2025, j'ai amener plusieurs changement et des améliorations dans le CDC.
 
 *(Contenu et qualité suffisants.)*
 
@@ -39,18 +39,24 @@ Après avoir fait le MVP, le groupe décide de changer l'UML pour que celui-ci s
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
 *→ Ajouter le lien GitHub correspondant.*
+Pour la partie base OO je me suis chargé de faire la classe Vehicule 
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *→ Ajouter le lien GitHub correspondant.*
+Dans la classe Vehicle j'ai utilisé @property et @setter afin de pouvoir sécuriser les attributs et valider les valeurs.
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *→ Ajouter le lien GitHub correspondant.*
 
+(à rajouter)
+
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
+
+(à rajouter)
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -86,6 +92,12 @@ Après avoir fait le MVP, le groupe décide de changer l'UML pour que celui-ci s
 - *utilisation de branches*  
 - *autres éléments pertinents*
 
+Le groupe a fait le code sur une seule branche (dev). Les commits servent à savoir quelles sont les changements faits par les autres membres en indiquant le changement avec des mots simples et facile à comprendre. 
+
+Quand un des membres du groupe voudrait tester ou changer beaucoup le code alors il crée une autre branche et test à partir de celui-ci.
+
+La commande git stash a été beaucoup utilisé afin d'avoir la toute nouvelle version du code avant d'amener nos changements personnel.
+
 ---
 
 ## Bonus
@@ -113,4 +125,4 @@ Après avoir fait le MVP, le groupe décide de changer l'UML pour que celui-ci s
 
 ---
 
-*Dernière mise à jour : 23/11/25*
+*Dernière mise à jour : 30/11/25*
