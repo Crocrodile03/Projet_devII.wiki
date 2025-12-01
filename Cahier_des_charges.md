@@ -53,7 +53,7 @@ et les contraintes de temps, budget ou maintenance.*
 
 (Nous utiliserons du Python 3.14 avec une base de donnée MYSQL mariaDB.)
 
-Il faut juste une interface avec très simple qui n'a pas besoin de réseau pour faire un système similaire à excel. *"Je clique, je note et c'est enregistré"*. Il n'y a pas besoin d'avoir un serveur pour les donnés car il faut juste enregistrer la plaque des voitures sauf pour les abonnés où le nom, prénom, mail(?) sont demandés. Le système doit être très simple juste pour enregistrer la voiture, un historique facile à trouver et calculer le paiement en heure.
+Suite à la demande du client, l'interface doit être très simple qui n'a pas besoin d'utilisation de réseau(un système similaire à Excel) *"Je clique, je note et c'est enregistré"*. Le système sert juste d'enregistrer les plaques des voitures (sauf pour les abonné où les données personnelle comme le nom, prénom, moyen de les contacter seront demandées). Le client demande que l'historique peut être retrouver facilement pour voir quand la voiture est rentré puis parti et combien elle a dû payer.
 
 Le budget est entre 5 000 et 6 000 euros et il faut que ce soit fini pour la saison d'été.
 le mvp doit être viable pour dans deux mois et le projet testable dans 4 mois.
