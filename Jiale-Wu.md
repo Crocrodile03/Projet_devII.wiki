@@ -56,8 +56,11 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
 
+Je me suis charger de faire les exceptions dans la fonction vehicules_entry.
+
+*→ Ajouter le lien GitHub correspondant.*
+https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
 (à rajouter)
 
 ### 7. Séance 2 — Avancé
@@ -87,6 +90,8 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
 - *en pratique*  
 - *dans l’organisation*
 
+Pour la participation, dans les réunions de groupe, je me suis charger de checker quelles sont les taches encore a faire et chercher la documentation des informations pour les autres.
+
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commits*  
@@ -94,9 +99,7 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
 - *utilisation de branches*  
 - *autres éléments pertinents*
 
-Le groupe a fait le code sur une seule branche (dev). Les commits servent à savoir quelles sont les changements faits par les autres membres en indiquant le changement avec des mots simples et facile à comprendre. 
-
-Quand un des membres du groupe voudrait tester ou changer beaucoup le code alors il crée une autre branche et test à partir de celui-ci.
+Le groupe a fait le code sur une seule branche (dev) au début. Les commits servent à savoir quelles sont les changements faits par les autres membres en indiquant le changement avec des mots simples et facile à comprendre. Par la suite pour garder une branche fonctionnel, nous avons décidé de créer d'autres branches pour éviter des conflits et de casser tout le code fonctionnel. 
 
 La commande git stash a été beaucoup utilisé afin d'avoir la toute nouvelle version du code avant d'amener nos changements personnel.
 
