@@ -47,7 +47,6 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
 *@property : utilisation des getters et setters.*  
 
 *→ Ajouter le lien GitHub correspondant.*
-https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
