@@ -96,7 +96,7 @@ Les 4 membres du groupe ont tous travailler dans chaque partie :
 
 -Cyril et Jiale sont primaire dans le wiki, le review est fait par Gaylor et Timothy.
 
--Les Epics et les US sont fait par Cyril et Gaylor.
+-Les Epics et les US sont fait par Cyril et Gaylor. Par après, changer pour raison de (?)
 
 -Tous les membres sont des reviewers de code fait par les autres.
 
