@@ -14,6 +14,8 @@ Lamand Gaylor
 *Les avez-vous relues, complétées et corrigées ?*  
 *(Contenu et qualité suffisants.)*
 
+J'ai relus l'entièreté du cahier des charges
+
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
@@ -34,18 +36,36 @@ L'ensemble du groupe a collaboré sur le diagramme UML, puis a été retravaille
 
 Definition de la classe Subscriber : 
 
+<img width="2587" alt="image" src="https://github.com/user-attachments/assets/fe3332b1-708e-4b02-8176-ccdfdcf81f78" />
+
+Utilisation : 
+
+<img width="2268" alt="image" src="https://github.com/user-attachments/assets/9214a96d-c3f4-4ada-abee-7186bb4a3ccc" />
+
+
+
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *→ Ajouter le lien GitHub correspondant.*
 
+<img width="1825" alt="image" src="https://github.com/user-attachments/assets/ed688859-b023-4a65-8e58-9a98abb5181b" />
+
+<img width="1737" alt="image" src="https://github.com/user-attachments/assets/a63f8214-9f08-4e86-ad90-e7dc2587c0f7" />
+
+
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *→ Ajouter le lien GitHub correspondant.*
 
+Nous utilisons différent(e)s listes/tuples pour gérée le nombre maximum de place simple ou spécial du parking, nombre de subscriber déjà inscrit.
+
+
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
+
+J'ai écrit les exceptions ```InvalidValueError``` et ```SubscriberConflictError```
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
