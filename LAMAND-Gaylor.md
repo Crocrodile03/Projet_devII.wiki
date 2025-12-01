@@ -22,7 +22,7 @@ Lamand Gaylor
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 *(Contenu et qualité suffisants.)*
 
-L'ensemble du groupe a collaboré sur le diagramme UML
+L'ensemble du groupe a collaboré sur le diagramme UML, puis a été retravailler suite à un changement dans la logique du code
 
 ---
 
@@ -31,6 +31,9 @@ L'ensemble du groupe a collaboré sur le diagramme UML
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
 *→ Ajouter le lien GitHub correspondant.*
+
+Definition de la classe Subscriber : 
+
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
