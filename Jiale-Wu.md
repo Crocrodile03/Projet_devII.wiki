@@ -46,7 +46,10 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 
+J'ai créer quatres property et quatres setter dans la class parking pour les quatres dernier variables (tarif_abonnement, timeout_limit, timeout_subscriber et payment).
+
 *→ Ajouter le lien GitHub correspondant.*
+https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
