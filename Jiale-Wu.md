@@ -16,7 +16,7 @@ Je me suis charger du review, compléter et détailler le CDC.
 *Les avez-vous relues, complétées et corrigées ?*  
 
 Oui, pendant la vérification de la prof lors du cours de 17/11/25. J'ai relu et corriger certains partie (il aura d'autres changement dans le CDC).
-23/11/2025, j'ai amener plusieurs changement et des améliorations dans le CDC.
+23/11/2025, j'ai amener plusieurs changement et des améliorations dans le CDC. Finalisation du CDC le 1/12/2025
 
 *(Contenu et qualité suffisants.)*
 
@@ -38,7 +38,7 @@ Après avoir fait le MVP, le groupe décide de changer l'UML pour que celui-ci s
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-Pour la partie base OO je me suis chargé de faire la classe Vehicule 
+Pour la partie base OO je me suis chargé de faire la classe Vehicule.
 
 *→ Ajouter le lien GitHub correspondant.*
 https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
@@ -46,21 +46,20 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 
-J'ai créer quatres property et quatres setter dans la class parking pour les quatres dernier variables (tarif_abonnement, timeout_limit, timeout_subscriber et payment).
+J'ai créer les property et setter dans la class parking des quatres dernier variables (tarif_abonnement, timeout_limit, timeout_subscriber et payment).
 
 *→ Ajouter le lien GitHub correspondant.*
 https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
+Dans notre projet, nous n'avons pas besoin d'autant de containers. Je n'ai pas fait de containers pour le projet.
 *→ Ajouter le lien GitHub correspondant.*
-
-(à rajouter)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 
-Je me suis charger de faire les exceptions dans la fonction vehicules_entry.
+Je me suis charger de faire les exceptions dans la fonction pour checker si la voiture est une voiture d'abonne ou non, checker si la voiture se trouve déja dans le parking ou pas et checker s'il reste encore des places spéciaux ou non.
 
 *→ Ajouter le lien GitHub correspondant.*
 https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
@@ -133,4 +132,4 @@ La commande git stash a été beaucoup utilisé afin d'avoir la toute nouvelle v
 
 ---
 
-*Dernière mise à jour : 30/11/25*
+*Dernière mise à jour : 1/12/25*
