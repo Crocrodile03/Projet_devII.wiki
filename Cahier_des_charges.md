@@ -34,17 +34,15 @@ Savoir combien et quel place handicapée, d'abonné et électique sont-prises
 
 Les fonctionnalités :
 
--Calculer la durée de la voiture garer dans le parking
+-Gérer la voiture : demande le type de voiture qui voudrai rentrer dans le parking, montrer si la voiture est déjà enregistré ou non dans le parking et montrer si ce type de voiture a encore une place dans le parking ou pas.
 
--La voiture de l'abonné
+-Gérer la voiture d'un abonner : entrer les données de l'abonné, le mettre dans la liste des abonnées, demander le paiement pour l'abonnement, checker si la voiture de l'abonné est-t-il déjà dans le parking (si oui montre où elle est garé sinon (?)) et fait une alerte si le nombre d'abonnement est-il atteint.
 
--Encodages des voitures
+-Gérer le temps : montrer combien de temps la voiture est rester dans le parking.
 
--Gérer le nombre de place et leurs types
+-Gérer le nombre de place et leurs types : trouver quel type de voiture est sur cette place (handicapé, électrique, visiteur ou abonné) et ,en cas où le parking est full, alerter les voitures qui veulent rentrer que il n'y a plus de place pour l'instant.
 
--Quand la voiture est partie et combien la personne doit payer
-
--Que se passe-t-il quand la voiture dépasse le temps autorisé à rester dans le parking
+-Gérer le temps des voitures garés dans le parking : si les voitures qui ne sont pas des abonnés sont garer au delà des 24, il faudra alerter le client que le temps de stationnement est dépassé et ,quand la voiture sort du parking, calculer le tarif du stationnement.
 
 
 ## 5. Contraintes techniques et autres
