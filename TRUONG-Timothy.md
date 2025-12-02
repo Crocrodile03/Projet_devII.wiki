@@ -18,8 +18,6 @@ Je n'ai pas rédiger le cahier des charges.
 
 Je l'ai entièrement relus et apporté quelques modifications de syntaxe.
 
-*(Contenu et qualité suffisants.)*
-
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
@@ -42,26 +40,31 @@ Le groupe dans son entièreté à collaboré pour la réalisation du diagramme U
 Définir : 
 <img width="884" height="260" alt="classVehicule" src="https://github.com/user-attachments/assets/3910dab4-bf2e-46c8-a7c8-f50d3f118047" />
 
+Instancier : 
+<img width="741" height="24" alt="Screenshot_8" src="https://github.com/user-attachments/assets/35a72c2e-4f04-4698-96ae-450ae303b834" />
+
 Utiliser : 
 <img width="926" height="419" alt="vehicule_leaves" src="https://github.com/user-attachments/assets/d4627634-caf8-4cbf-84d6-9038bc69eb8b" />
 
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+
 <img width="355" height="369" alt="getter_setter" src="https://github.com/user-attachments/assets/2445441c-dfc4-4f0a-b739-e84a1e415738" />
 
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub co
-<img width="1407" height="251" alt="find_vehicule_by_type" src="https://github.com/user-attachments/assets/cca561a8-9499-4107-bb23-b4426e112534" />
-rrespondant.*
 
+<img width="1407" height="251" alt="find_vehicule_by_type" src="https://github.com/user-attachments/assets/cca561a8-9499-4107-bb23-b4426e112534" />
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+
+<img width="1278" height="170" alt="Screenshot_5" src="https://github.com/user-attachments/assets/84669904-57b1-46cb-8d15-c999d9363b21" />
+
+<img width="1073" height="358" alt="Screenshot_7" src="https://github.com/user-attachments/assets/ef33fcd1-a4a7-49fb-9350-f6e77e5688e5" />
+
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -87,14 +90,14 @@ rrespondant.*
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+- *en pratique*  : rédaction de code pour plusieurs classes et leurs méthodes, j'ai souvent coder une base pour que mon groupe puisse y voir plus clair dans l'organisation ou la syntaxe du code
+- *dans l’organisation* : j'ai participé au réunions de groupe, l'organisation se faisait un peu d'elle même
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
-- *format de noms de commits*  
+- *format de noms de commits* : J'ai essayé de garder un ensemble de commentaires de commit cohérent, indiquant si le commit était relatif à un ajout, un  fix ou autre.
 - *nombre de commits*  
-- *utilisation de branches*  
+- *utilisation de branches*  : j'ai majoritairement utilisé la branche dev pour coder, à quelques exceptions près comme l'ajout des Exceptions que j'ai push dans la branche dédiée "error". 
 - *autres éléments pertinents*
 
 ---
