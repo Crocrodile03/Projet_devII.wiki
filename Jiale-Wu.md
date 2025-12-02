@@ -53,7 +53,6 @@ https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-Dans notre projet, nous n'avons pas besoin d'autant de containers. Je n'ai pas fait de containers pour le projet.
 *→ Ajouter le lien GitHub correspondant.*
 
 ### 6. Séance 2 — Exception
