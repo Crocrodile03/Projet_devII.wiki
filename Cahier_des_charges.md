@@ -107,8 +107,8 @@ Les 4 membres du groupe ont tous travailler dans chaque partie :
 
 ### Schéma UML
 
-<img width="990" height="679" alt="Screenshot_4" src="https://github.com/user-attachments/assets/84072070-c5ff-4146-8c9d-d204872cf235" />
 
+<img width="881" height="624" alt="Screenshot_9" src="https://github.com/user-attachments/assets/57b93791-744a-4bd0-8d70-172b633fb708" />
 
 
 
