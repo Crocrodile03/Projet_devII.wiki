@@ -92,13 +92,15 @@ La voiture vienne au parking, sa plaque est enregistrer sur le system. La voitur
 
 Les 4 membres du groupe ont tous travailler dans chaque partie :
 
--Timothy et Cyril sont primaires dans le codage, Jiale et Gaylor sont secondaire. 
+-Chaque membre a eu une partie du code à faire. 
 
 -Cyril et Jiale sont primaire dans le wiki, le review est fait par Gaylor et Timothy.
 
 -Les Epics et les US sont fait par Cyril et Gaylor. Par après, changer pour raison de (?)
 
 -Tous les membres sont des reviewers de code fait par les autres.
+
+-Réunion pour vérifier si le code fonctionne est-il fonctionnel.
 
 ## 10. Annexes
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
