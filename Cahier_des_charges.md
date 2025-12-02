@@ -96,11 +96,11 @@ Les 4 membres du groupe ont tous travailler dans chaque partie :
 
 -Cyril et Jiale sont primaire dans le wiki, le review est fait par Gaylor et Timothy.
 
--Les Epics et les US sont fait par Cyril et Gaylor. Par après, changer pour raison de (?)
+-Les Epics et les US sont fait par Cyril et Gaylor. Par après, Jiale a fait un changement d'Epic et de quelques US.
 
 -Tous les membres sont des reviewers de code fait par les autres.
 
--Réunion pour vérifier si le code fonctionne est-il fonctionnel.
+-Réunion pour vérifier si le code est-il fonctionnel.
 
 ## 10. Annexes
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
