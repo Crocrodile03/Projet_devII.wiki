@@ -107,8 +107,8 @@ Les 4 membres du groupe ont tous travailler dans chaque partie :
 
 ### Schéma UML
 
+<img width="871" height="626" alt="Screenshot_10" src="https://github.com/user-attachments/assets/4e9e6f4b-c995-4270-9a96-f766c5bba163" />
 
-<img width="881" height="624" alt="Screenshot_9" src="https://github.com/user-attachments/assets/57b93791-744a-4bd0-8d70-172b633fb708" />
-
+Justification : Héritage Subscriber(Vehicule) --> Dans le cadre de notre programme, un abonné est géré comme un vehicule avec un "type_vehicule" spécifique : "abonné", de plus il contient des attributs supplémentaires (nom, prénom, téléphone...)
 
 
