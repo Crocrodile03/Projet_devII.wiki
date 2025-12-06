@@ -58,10 +58,9 @@ https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 
-Je me suis charger de faire les exceptions dans la fonction pour checker si la voiture est une voiture d'abonne ou non, checker si la voiture se trouve déja dans le parking ou pas et checker s'il reste encore des places spéciaux ou non.
+
 
 *→ Ajouter le lien GitHub correspondant.*
-https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
 (à rajouter)
 
 ### 7. Séance 2 — Avancé
