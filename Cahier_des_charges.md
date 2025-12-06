@@ -32,17 +32,17 @@ Encodage des voitures des clients avec leur plaque. (visible sur la page et enco
 Encodage des voitures des abonnés avec leur plaque et leur nom, prénom et contact
 Savoir combien et quel place handicapée, d'abonné et électique sont-prises
 
-Les fonctionnalités :
+Dans ce projet nous trouverons des fonctionnalités :
 
--Gérer la voiture : demande le type de voiture qui voudrai rentrer dans le parking, montrer si la voiture est déjà enregistré ou non dans le parking et montrer si ce type de voiture a encore une place dans le parking ou pas.
+-Gérer l'entrée et la sortie de la voiture. Lors de l'entrée la plaque de la voiture sera enregistrer, vérifie de quel type de voiture entre et lors de la sortie la voiture reçoit un montant pour le paiement.
 
--Gérer la voiture d'un abonner : entrer les données de l'abonné, le mettre dans la liste des abonnées, demander le paiement pour l'abonnement, checker si la voiture de l'abonné est-t-il déjà dans le parking (si oui montre où elle est garé sinon (?)) et fait une alerte si le nombre d'abonnement est-il atteint.
+-Gérer les abonnés. Lorsque une personne demande d'être un abonné du parking, elle devra remplir le formulaire de donnés personnel dont le nom, prénom, mail et plaque de voiture. Une place sera réservé pour l'abonné et lors de son entré dans le parking, l'abonné n'a pas besoin de payer car il a déjà payer (normalement) lors du demande d'abonnement.
 
--Gérer le temps : montrer combien de temps la voiture est rester dans le parking.
+-Gérer le paiement. Lorsqu'une voiture voudrait quitter le parking, le système calcule l'horaire de l'entré et de la sortie pour avoir le tarif qu'il faut payer(1 euro/h).
 
--Gérer le nombre de place et leurs types : trouver quel type de voiture est sur cette place (handicapé, électrique, visiteur ou abonné) et ,en cas où le parking est full, alerter les voitures qui veulent rentrer que il n'y a plus de place pour l'instant.
+-Gérer les places de parking. Quand le parking est complet, les voitures qui voudront rentrer devra attendre ou repartir en attendant qu'une voiture de libère. Le système notera aussi de quel type de voiture est entrée.
 
--Gérer le temps des voitures garés dans le parking : si les voitures qui ne sont pas des abonnés sont garer au delà des 24, il faudra alerter le client que le temps de stationnement est dépassé et ,quand la voiture sort du parking, calculer le tarif du stationnement.
+-Il aura une interface simple pour pouvoir choisir.
 
 
 ## 5. Contraintes techniques et autres
