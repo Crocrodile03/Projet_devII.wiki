@@ -90,7 +90,7 @@ https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
 - *en pratique*  
 - *dans l’organisation*
 
-Pour la participation, dans les réunions de groupe, je me suis charger de checker quelles sont les taches encore a faire et chercher la documentation des informations pour les autres.
+Pour la participation, dans les réunions de groupe, je me suis charger de checker quelles sont les taches encore a faire et chercher la documentation des informations pour les autres. Les taches sont repartis en regardant qu'est ce qui manque encore comme parties a faire et si besoin nous faisons des appels et travaillons ensembles.
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
