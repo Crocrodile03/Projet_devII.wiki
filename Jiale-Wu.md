@@ -46,7 +46,7 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 
-J'ai créer les property et setter dans la class parking des quatres dernier variables (tarif_abonnement, timeout_limit, timeout_subscriber et payment).
+J'ai créer les property et setter dans la class parking des quatres dernier variables (tarif_abonnement, timeout_limit, timeout_subscriber et payment dont payement à été retiré par la suite).
 
 *→ Ajouter le lien GitHub correspondant.*
 https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
@@ -58,10 +58,10 @@ https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 
-
+Pour les exceptions j'ai fait MissingVehiculeError et InvalidTypeError.
 
 *→ Ajouter le lien GitHub correspondant.*
-(à rajouter)
+https://github.com/Crocrodile03/Projet_devII/blob/dev/exception.py
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -78,8 +78,24 @@ https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
+
+Pour les spécification j'ai fait les pre/post de la méthode vehicule_entry et dans le fichier vehicule.py.
+
+
+https://github.com/Crocrodile03/Projet_devII/blob/dev/parking.py
+
+https://github.com/Crocrodile03/Projet_devII/blob/dev/vehicule.py
+
+
 *Deux tests unitaires pertinents.*  
+
+J'ai fait les tests unitaire de vehicule.py et subscriber.py.
+
 *→ Ajouter le lien GitHub correspondant.*
+https://github.com/Crocrodile03/Projet_devII/blob/dev/test_vehicule.py
+
+http://github.com/Crocrodile03/Projet_devII/blob/dev/test_subscriber.py
+
 
 ---
 
@@ -90,18 +106,16 @@ https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
 - *en pratique*  
 - *dans l’organisation*
 
-Pour la participation, dans les réunions de groupe, je me suis charger de checker quelles sont les taches encore a faire et chercher la documentation des informations pour les autres. Les taches sont repartis en regardant qu'est ce qui manque encore comme parties a faire et si besoin nous faisons des appels et travaillons ensembles.
+Pour la participation, dans les réunions de groupe, je me suis charger de checker quelles sont les taches encore à faire et chercher la documentation des informations pour les autres. Les tâches sont repartis en regardant qu'est-ce qui manque encore comme parties à faire et si besoin nous faisons des appels et travaillons ensembles.
+
+Dans l'organisation, je rappel certains tâches encore à faire (dans le cas si Cyril à oublié de le dire) et nous planifions une réunion quand tous les membres du groupes ont le temps afin de mettre des points en commun et de discuter sur certains points.
 
 ### 10. Séance 3 — Git
-*Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
-
-Le groupe a fait le code sur une seule branche (dev) au début. Les commits servent à savoir quelles sont les changements faits par les autres membres en indiquant le changement avec des mots simples et facile à comprendre. Par la suite pour garder une branche fonctionnel, nous avons décidé de créer d'autres branches pour éviter des conflits et de casser tout le code fonctionnel. 
-
-La commande git stash a été beaucoup utilisé afin d'avoir la toute nouvelle version du code avant d'amener nos changements personnel.
+*Expliquer votre usage de Git :*
+- *format de noms de commits :* J'ai fai en sorte que chaque commit que je faisais correspond à la tâche que j'ai fais au moment avec quelques mots.
+- *nombre de commits :* J'ai 5 commits 
+- *utilisation de branches :* Au début nous avons travailler sur le même branche mais ça peut causer des conflits alors chacun travail sur sa branche personnelle et ensuite on les merge dans dev, s'il n'y pas de problème on merge dev sur main pour avoir une branche qui fonctionne pendant les présentations. 
+- *autres éléments pertinents :* On a dû gérer quelque conflits car une fois j'ai travaillé en même temps sur la branche dev avec Gaylor et on a preque push en même temps, il y a eu quelque conflit dans 2,3 fichiers qui a été régler par la suite.
 
 ---
 
