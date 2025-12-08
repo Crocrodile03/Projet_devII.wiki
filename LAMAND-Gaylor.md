@@ -85,21 +85,23 @@ J'ai écrit les exceptions ```InvalidValueError``` et ```SubscriberConflictError
 *Deux tests unitaires pertinents.*  
 *→ Ajouter le lien GitHub correspondant.*
 
+J'ai réaliser le test unitaires test_parking.py https://github.com/Crocrodile03/Projet_devII/blob/dev/test_parking.py
+
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  
+- *en pratique*
 - *dans l’organisation*
-
+J'ai pris mon temps pour comprendre le code en demandant aides aux autres du groupes puis au fur et a mesure du temps j'ai pu avancer dans mes codes avec plus de confiances, on a eu beaucoup de discussion de groupe de comment avancer sur le projet et pour la répartition des tâches 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
+- *format de noms de commits*  J'explique ce que mes changement apportent/modifient
+- *nombre de commits*  5
+- *utilisation de branches* J'ai principalement utilisé la branche dev puisque j'ai beaucoup retravaillé sur des codes déjà établit
+- *autres éléments pertinents* Je n'avais presque pas utilisé github auparavant, je suis très satisfaits du gain de connaissance que ce cours m'a appris dans cet outils 
 
 ---
 
