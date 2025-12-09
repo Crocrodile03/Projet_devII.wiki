@@ -63,7 +63,8 @@ Suite à des recherches, un développeur indépendant junior peut avoir 300-400�
 
 ## 6. Données, stockage et intégration (pas besoin pour l'instant)
 *Décrire les types de données, formats (CSV, JSON, base de données) et éventuelles intégrations externes.*
-Une base de donnée avec du json pour récupérer les données.
+
+On récupère les voitures dans un fichier json.
 
 ## 7. Livrables et échéances
 *Lister les livrables attendus (code, documentation, rapport, démo) et les jalons du projet.*
