@@ -1,6 +1,6 @@
 # Scénarios de Tests - Système de Gestion de Parking
 
-## 📋 Vue d'ensemble
+## Vue d'ensemble
 Ce document présente tous les scénarios de tests unitaires du système de gestion de parking, organisés par fonctionnalité pour faciliter la compréhension et la validation.
 
 ---
@@ -236,7 +236,7 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 
 ---
 
-## 📊 Résumé des Tests par Catégorie
+## Résumé des Tests par Catégorie
 
 | **Classe** | **Nombre de scénarios** | **Nombre de tests** | **Couverture** |
 |------------|-------------------------|---------------------|----------------|
@@ -248,7 +248,7 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 
 ---
 
-## 🎯 Types d'exceptions testées
+## Types d'exceptions testées
 
 | **Exception** | **Situation** | **Tests concernés** |
 |--------------|---------------|-------------------|
@@ -287,21 +287,5 @@ python -m unittest test_parking.TestParking.test_vehicules_entry_immatriculation
 - Couverture : `pytest-cov`
 - Mocking : `unittest.mock.MagicMock`, `patch`, `mock_open`
 - Assertions : `assertEqual`, `assertTrue`, `assertRaises`, `assertIn`, etc.
-
-### Résultats de couverture
-- **exception.py** : 100% ✅
-- **subscriber.py** : 100% ✅
-- **vehicule.py** : 90% ✅
-- **parking.py** : 88% ✅
-- **TOTAL** : 92% ✅ (objectif 85% dépassé)
-
----
-
-## ✅ Légende des colonnes
-
-- **Aspect testé** : Fonctionnalité ou comportement vérifié
-- **Données d'entrée** : Paramètres et conditions initiales du test
-- **Résultat attendu** : Comportement ou valeur espérée après exécution
-- **Méthode de test** : Nom de la méthode de test unitaire correspondante
 
 ---
