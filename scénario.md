@@ -236,35 +236,6 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 
 ---
 
-## Résumé des Tests par Catégorie
-
-| **Classe** | **Nombre de scénarios** | **Nombre de tests** | **Couverture** |
-|------------|-------------------------|---------------------|----------------|
-| Vehicule | 4 scénarios | 18 tests | Initialisation, validation, durée, sérialisation |
-| Subscriber | 6 scénarios | 26 tests | Création, validation, abonnement, sérialisation |
-| Parking | 12 scénarios | 41 tests | Gestion complète avec validation immatriculation |
-| Exception | 4 scénarios | 14 tests | Toutes les exceptions personnalisées |
-| **TOTAL** | **26 scénarios** | **99 tests** | **Couverture 92%** |
-
----
-
-## Types d'exceptions testées
-
-| **Exception** | **Situation** | **Tests concernés** |
-|--------------|---------------|-------------------|
-| `VehiculeError` | Véhicule déjà présent | Entrée de véhicule |
-| `InvalidTypeError` | Type de véhicule inconnu | Entrée de véhicule |
-| `SubscriberConflictError` | Abonné en conflit | Entrée d'abonné |
-| `MissingVehiculeError` | Véhicule introuvable | Sortie, calcul tarif |
-| `InvalidValueSubscriberError` | Données abonné invalides | Validation abonné |
-| `CapacityError` | Parking plein | Gestion capacité |
-| `FullSubscriberCapacityError` | Capacité abonnés atteinte | Abonnement |
-| `CapacityFullError` | Parking complètement plein | Gestion globale |
-| `FailToLoad` | Erreur sauvegarde | Persistance données |
-| `IsASubscriber` | Suppression abonné interdite | Gestion abonnés |
-
----
-
 ## Notes d'exécution
 
 ### Comment exécuter les tests
