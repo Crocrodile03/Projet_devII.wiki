@@ -265,7 +265,7 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 
 ---
 
-## 📝 Notes d'exécution
+## Notes d'exécution
 
 ### Comment exécuter les tests
 ```bash
