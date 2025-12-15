@@ -107,8 +107,8 @@ Les 4 membres du groupe ont tous travailler dans chaque partie :
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
 
 ### Schéma UML
+<img width="867" height="662" alt="Screenshot_12" src="https://github.com/user-attachments/assets/1e8a464d-7c3b-44a7-b129-516d950c1826" />
 
-<img width="863" height="686" alt="Screenshot_11" src="https://github.com/user-attachments/assets/9f4cd9ea-b357-46b3-9182-1ae0ca56fc7d" />
 
 La classe parking permet de gérer tous les aspects du parking, gestion des emplacements ainsi que la sortie des véhicules.
 Dans ses méthodes la classe parking gère les instances de véhicule et de subscriber.
