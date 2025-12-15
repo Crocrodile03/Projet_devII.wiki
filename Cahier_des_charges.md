@@ -108,8 +108,11 @@ Les 4 membres du groupe ont tous travailler dans chaque partie :
 
 ### Schéma UML
 
-<img width="871" height="626" alt="Screenshot_10" src="https://github.com/user-attachments/assets/4e9e6f4b-c995-4270-9a96-f766c5bba163" />
+<img width="900" height="693" alt="Screenshot_7" src="https://github.com/user-attachments/assets/054f9371-a08c-4d75-98fe-113f9120ab3c" />
 
-Justification : Héritage Subscriber(Vehicule) --> Dans le cadre de notre programme, un abonné est géré comme un vehicule avec un "type_vehicule" spécifique : "abonné", de plus il contient des attributs supplémentaires (nom, prénom, téléphone...)
+La classe parking permet de gérer tous les aspects du parking, gestion des emplacements ainsi que la sortie des véhicules.
+Dans ses méthodes la classe parking gère les instances de véhicule et de subscriber.
+
+Héritage Subscriber(Vehicule) --> Dans le cadre de notre programme, un abonné est géré comme un vehicule avec un "type_vehicule" spécifique : "abonné", de plus il contient des attributs supplémentaires (nom, prénom, téléphone...)
 
 
