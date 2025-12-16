@@ -54,6 +54,9 @@ Nous utilisons différents containers. Un container _tuple_ qui sert a stocker l
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
 J'ai rédigé l'exeption ```CapacityError```, ```CapacityFullError```
+<img width="691" height="195" alt="image" src="https://github.com/user-attachments/assets/cb7b1780-48e5-442c-b8ba-cf0e0581f8d3" />
+<img width="1139" height="175" alt="image" src="https://github.com/user-attachments/assets/8bf3a7eb-8734-4bb2-80de-ede2fca267a6" />
+
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -64,14 +67,28 @@ J'ai rédigé l'exeption ```CapacityError```, ```CapacityFullError```
 - *décorateurs*  
 *→ Ajouter trois liens GitHub correspondant.*
 
-J'utilise des lambda pour la gestion d'erreur avec l'interface graphique
+J'utilise des lambda pour la gestion d'erreur avec l'interface graphique:
+<img width="1079" height="101" alt="image" src="https://github.com/user-attachments/assets/98377e92-f7f8-4b17-bc27-0cff9ca49b8a" />
+
+Nous utilisons des expressions régulières. Nous nous sommes rendu compte que nous faisions souvent la même boucle pour retrouver un véhicule et on a donc décidé de mettre une méthode pour ça :
+
+<img width="1085" height="256" alt="image" src="https://github.com/user-attachments/assets/07848af4-7722-4255-89ad-abcc66d3fca3" />
+
+On a aussi mis des décorateurs :
+<img width="1037" height="209" alt="image" src="https://github.com/user-attachments/assets/a3921c26-7e14-42af-b996-54a7344b3ba8" />
+<img width="693" height="113" alt="image" src="https://github.com/user-attachments/assets/02b26559-4661-458e-a1cb-5deea25f9eab" />
+ 
+
 
 ---
 
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-*Deux spécifications bien rédigées.*  
+*Deux spécifications bien rédigées.*
+<img width="1047" height="210" alt="image" src="https://github.com/user-attachments/assets/96cb75a3-a409-4070-8a00-7b097e07df7a" />
+<img width="854" height="290" alt="image" src="https://github.com/user-attachments/assets/446725a1-614a-4443-953a-dc9ea8fc420d" />
+
 *Deux tests unitaires pertinents.*  
 *→ Ajouter le lien GitHub correspondant.*
 
