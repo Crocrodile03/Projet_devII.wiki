@@ -17,7 +17,7 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 ### Scénario 1.2 : Validation d'immatriculation véhicule
 | **Aspect testé** | **Données d'entrée** | **Résultat attendu** | **Méthode de test** |
 |------------------|---------------------|---------------------|-------------------|
-| Immatriculation vide | immat="" | Véhicule créé avec immat vide | `test_vehicule_immatriculation_vide` |
+| Immatriculation vide | immat="" | Error immatriculation peut pas être vide | `test_vehicule_immatriculation_vide` |
 | Chiffres uniquement | immat="123456" | Véhicule créé correctement | `test_vehicule_immatriculation_chiffres_uniquement` |
 | Lettres uniquement | immat="ABCDEF" | Véhicule créé correctement | `test_vehicule_immatriculation_lettres_uniquement` |
 | Caractères spéciaux | immat="AB-123@#" | Véhicule créé correctement | `test_vehicule_immatriculation_caracteres_speciaux` |
