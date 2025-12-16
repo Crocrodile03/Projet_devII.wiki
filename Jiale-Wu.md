@@ -11,7 +11,7 @@ Wu Jiale
 ### 1. Séance 1 — Cahier des charges
 *Quelles parties du cahier des charges avez-vous rédigées ?* 
 
-Je me suis charger du review, compléter et détailler le CDC.
+Je me suis chargé de compléter et détailler le CDC.
 
 *Les avez-vous relues, complétées et corrigées ?*  
 
@@ -69,12 +69,17 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/exception.py
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
+
+L'équipe a collaboré ensemble pour faire ceci.
+
 - *expressions régulières*  
 - *filtres et maps*  
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
 *→ Ajouter trois liens GitHub correspondant.*
+
+https://github.com/Crocrodile03/Projet_devII/wiki/LAMAND-Cyril#7-s%C3%A9ance-2--avanc%C3%A9
 
 ---
 
@@ -83,24 +88,17 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/exception.py
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 
-Pour les spécification j'ai fait les pre/post de la méthode vehicule_entry et dans le fichier vehicule.py.
-
+J'ai spécifié les méthodes generer_paiement et calculate_tarif.
 
 https://github.com/Crocrodile03/Projet_devII/blob/dev/parking.py
 
-https://github.com/Crocrodile03/Projet_devII/blob/dev/vehicule.py
-
-
 *Deux tests unitaires pertinents.*  
 
-J'ai fait les premiers tests unitaire de vehicule.py et subscriber.py.
+J'ai fait les premiers tests unitaire dans le fichier vehicule.py.
 
 *→ Ajouter le lien GitHub correspondant.*
 
 https://github.com/Crocrodile03/Projet_devII/blob/dev/test_vehicule.py
-
-http://github.com/Crocrodile03/Projet_devII/blob/dev/test_subscriber.py
-
 
 ---
 
@@ -118,7 +116,7 @@ Dans l'organisation, je rappel certains tâches encore à faire (dans le cas si 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*
 - *format de noms de commits :* J'ai fai en sorte que chaque commit que je faisais correspond à la tâche que j'ai fais au moment avec quelques mots.
-- *nombre de commits :* J'ai 5 commits 
+- *nombre de commits :* J'ai 14 commits 
 - *utilisation de branches :* Au début nous avons travailler sur le même branche mais ça peut causer des conflits alors chacun travail sur sa branche personnelle et ensuite on les merge dans dev, s'il n'y pas de problème on merge dev sur main pour avoir une branche qui fonctionne pendant les présentations. 
 - *autres éléments pertinents :* On a dû gérer quelque conflits car une fois j'ai travaillé en même temps sur la branche dev avec Gaylor et on a preque push en même temps, il y a eu quelque conflit dans 2,3 fichiers qui a été régler par la suite.
 
