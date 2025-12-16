@@ -102,7 +102,7 @@ Utiliser :
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commits* : J'ai essayé de garder un ensemble de commentaires de commit cohérent, indiquant si le commit était relatif à un ajout, un  fix ou autre.
-- *nombre de commits*  
+- [*nombre de commits*](https://github.com/Crocrodile03/Projet_devII/graphs/contributors)  
 - *utilisation de branches*  : j'ai majoritairement utilisé la branche dev pour coder, à quelques exceptions près comme l'ajout des Exceptions que j'ai push dans la branche dédiée "error". 
 - *autres éléments pertinents*
 
