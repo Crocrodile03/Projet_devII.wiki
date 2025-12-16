@@ -32,7 +32,6 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 |------------------|---------------------|---------------------|-------------------|
 | Durée avec minutes (arrondi) | Stationnement de 2h30 | Durée = 3 heures (arrondi supérieur) | `test_get_duration` |
 | Durée exacte en heures | Stationnement de 2h00 | Durée = 2 heures | `test_get_duration_exact_hours` |
-| Type de retour | Durée quelconque | Renvoie un entier | `test_get_duration_returns_integer` |
 
 ### Scénario 1.4 : Sérialisation et setters
 | **Aspect testé** | **Données d'entrée** | **Résultat attendu** | **Méthode de test** |
