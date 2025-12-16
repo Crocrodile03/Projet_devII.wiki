@@ -151,7 +151,7 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 | Sortie électrique | immat électrique présente | Véhicule retiré, capacity[2] -1 | `test_vehicules_leave_electrique` |
 | Véhicule absent | immat="NOPE-000" inexistante | Exception MissingVehiculeError | `test_vehicules_leave` |
 
-### Scénario 3.8 : Sortie de véhicules - validation immatriculation
+### Scénario 3.7 : Sortie de véhicules - validation immatriculation
 | **Aspect testé** | **Données d'entrée** | **Résultat attendu** | **Méthode de test** |
 |------------------|---------------------|---------------------|-------------------|
 | Immatriculation vide | immat="" | Exception MissingVehiculeError | `test_vehicules_leave_immatriculation_vide` |
