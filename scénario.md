@@ -17,7 +17,8 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 ### Scénario 1.2 : Validation d'immatriculation véhicule
 | **Aspect testé** | **Données d'entrée** | **Résultat attendu** | **Méthode de test** |
 |------------------|---------------------|---------------------|-------------------|
-| Immatriculation vide | immat="" | Error immatriculation peut pas être vide | `test_vehicule_immatriculation_vide` |
+| Immatriculation vide | immat="" | Exception InvalidImmatriculationError | `test_vehicule_immatriculation_vide` |
+| Immatriculation espaces uniquement | immat="   " | Exception InvalidImmatriculationError | `test_vehicule_immatriculation_espaces_uniquement` |
 | Chiffres uniquement | immat="123456" | Véhicule créé correctement | `test_vehicule_immatriculation_chiffres_uniquement` |
 | Lettres uniquement | immat="ABCDEF" | Véhicule créé correctement | `test_vehicule_immatriculation_lettres_uniquement` |
 | Caractères spéciaux | immat="AB-123@#" | Véhicule créé correctement | `test_vehicule_immatriculation_caracteres_speciaux` |
@@ -56,6 +57,7 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 | **Aspect testé** | **Données d'entrée** | **Résultat attendu** | **Méthode de test** |
 |------------------|---------------------|---------------------|-------------------|
 | Immatriculation vide | immat="" | Error immatriculation peut pas être vide | `test_subscriber_immatriculation_vide` |
+| Immatriculation espaces uniquement | immat="   " | Error immatriculation peut pas être vide | `test_subscriber_immatriculation_espaces_uniquement` |
 | Chiffres uniquement | immat="123456789" | Abonné créé correctement | `test_subscriber_immatriculation_chiffres_uniquement` |
 | Lettres uniquement | immat="ABCDEFGH" | Abonné créé correctement | `test_subscriber_immatriculation_lettres_uniquement` |
 | Caractères spéciaux | immat="AB-123@#$" | Abonné créé correctement | `test_subscriber_immatriculation_caracteres_speciaux` |
@@ -144,20 +146,30 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 ### Scénario 3.6 : Calcul des tarifs
 | **Aspect testé** | **Données d'entrée** | **Résultat attendu** | **Méthode de test** |
 |------------------|---------------------|---------------------|-------------------|
-| Tarif normal | Durée=3h, tarif=1€/h | Montant = 3€ | `test_calculate_tarif` |
-| Tarif maximum | Durée=20h, maxtarif=10€ | Montant = 10€ (plafonné) | `test_calculate_tarif` |
-| Durée en int | Durée=5 (entier) | Montant = 5€ | `test_calculate_tarif_with_int_duration` |
-| Durée en float | Durée=3.5 (décimal) | Montant = 3.5€ | `test_calculate_tarif_with_float_duration` |
-| Véhicule inexistant | immat="NOPE" | Exception MissingVehiculeError | `test_calculate_tarif` |
+| Sortie normale visiteur | immat="AA-123" présente | Véhicule retiré, capacity décrémentée | `test_vehicules_leave` |
+| Sortie handicapé | immat handicapé présente | Véhicule retiré, capacity[1] -1 | `test_vehicules_leave_handicape` |
+| Sortie électrique | immat électrique présente | Véhicule retiré, capacity[2] -1 | `test_vehicules_leave_electrique` |
+| Véhicule absent | immat="NOPE-000" inexistante | Exception MissingVehiculeError | `test_vehicules_leave` |
 
-### Scénario 3.7 : Détection de dépassement de temps (timeout)
+### Scénario 3.8 : Sortie de véhicules - validation immatriculation
+| **Aspect testé** | **Données d'entrée** | **Résultat attendu** | **Méthode de test** |
+|------------------|---------------------|---------------------|-------------------|
+| Immatriculation vide | immat="" | Exception MissingVehiculeError | `test_vehicules_leave_immatriculation_vide` |
+| Immatriculation inexistante | immat non présente | Exception MissingVehiculeError | `test_vehicules_leave_immatriculation_inexistante` |
+| Chiffres uniquement | immat="999888" | Sortie réussie | `test_vehicules_leave_immatriculation_chiffres` |
+| Lettres uniquement | immat="ZZYYXX" | Sortie réussie | `test_vehicules_leave_immatriculation_lettres` |
+| Caractères spéciaux | immat="XX-99@#" | Sortie réussie | `test_vehicules_leave_immatriculation_caracteres_speciaux` |
+| Avec espaces | immat="YY 88 ZZ" | Sortie réussie | `test_vehicules_leave_immatriculation_espaces` |
+| Sensibilité casse | "ABC-123" vs "abc-123" | Exception si casse différente | `test_vehicules_leave_casse_sensible` |
+
+### Scénario 3.8 : Détection de dépassement de temps (timeout)
 | **Aspect testé** | **Données d'entrée** | **Résultat attendu** | **Méthode de test** |
 |------------------|---------------------|---------------------|-------------------|
 | Parking vide | Aucun véhicule | timeout() = False | `test_timeout_empty_parking` |
 | Visiteur dépassé | Entrée il y a 30h (>24h) | timeout() = True | `test_timeout` |
 | Abonné dépassé | Entrée il y a 31j (>30j) | timeout() = True | `test_timeout` |
 
-### Scénario 3.8 : Sauvegarde et chargement d'état
+### Scénario 3.9 : Sauvegarde et chargement d'état
 | **Aspect testé** | **Données d'entrée** | **Résultat attendu** | **Méthode de test** |
 |------------------|---------------------|---------------------|-------------------|
 | Sauvegarde réussie | Parking avec véhicules | Fichier JSON créé | `test_save_state_success` |
@@ -165,7 +177,7 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 | Chargement fichier vide | Fichier vide | Parking vide initialisé | `test_load_state_empty_file` |
 | Chargement JSON invalide | JSON corrompu | Parking vide, capacité [0,0,0,0] | `test_load_state_invalid_json` |
 
-### Scénario 3.9 : Génération de reçu de paiement
+### Scénario 3.10 : Génération de reçu de paiement
 | **Aspect testé** | **Données d'entrée** | **Résultat attendu** | **Méthode de test** |
 |------------------|---------------------|---------------------|-------------------|
 | Génération PDF | immat="AA-123", montant=4€ | Fichier PDF créé dans dossier paiements | `test_generer_paiement` |
@@ -204,6 +216,23 @@ Ce document présente tous les scénarios de tests unitaires du système de gest
 |------------------|---------------------|---------------------|-------------------|
 | Héritage MyException | Toutes exceptions | Toutes héritent de MyException | `test_exception_inheritance` |
 | Lever et attraper | raise Exception | Exception levée et attrapée | `test_exception_can_be_raised` |
+
+---
+
+## Types d'exceptions testées
+
+| **Exception** | **Situation** | **Tests concernés** |
+|--------------|---------------|-------------------|
+| `VehiculeError` | Véhicule déjà présent | Entrée de véhicule |
+| `InvalidTypeError` | Type de véhicule inconnu | Entrée de véhicule |
+| `SubscriberConflictError` | Abonné en conflit | Entrée d'abonné |
+| `MissingVehiculeError` | Véhicule introuvable | Sortie, calcul tarif |
+| `InvalidValueSubscriberError` | Données abonné invalides | Validation abonné |
+| `CapacityError` | Parking plein | Gestion capacité |
+| `FullSubscriberCapacityError` | Capacité abonnés atteinte | Abonnement |
+| `CapacityFullError` | Parking complètement plein | Gestion globale |
+| `FailToLoad` | Erreur sauvegarde | Persistance données |
+| `IsASubscriber` | Suppression abonné interdite | Gestion abonnés |
 
 ---
 
