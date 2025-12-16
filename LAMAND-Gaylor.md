@@ -99,6 +99,12 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/main.py
 
 J'ai réaliser le test unitaires test_parking.py https://github.com/Crocrodile03/Projet_devII/blob/dev/test_parking.py
 
+Et les pre/post de ```subscribe``` et ```find_vehicule```
+<img width="1169" alt="image" src="https://github.com/user-attachments/assets/3d9f313c-7e31-4e67-b142-0bebc9e4e669" />
+
+<img width="1352" alt="image" src="https://github.com/user-attachments/assets/daba1bff-b421-494a-b727-ab8cf35ca918" />
+
+
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
