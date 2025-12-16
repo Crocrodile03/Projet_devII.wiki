@@ -85,6 +85,11 @@ J'ai écrit les exceptions ```InvalidValueError```
 
 ---
 
+@staticmethod
+https://github.com/Crocrodile03/Projet_devII/blob/dev/main.py
+<img width="1006" alt="image" src="https://github.com/user-attachments/assets/dcd00b36-62f9-49a9-a7e3-472c275aa3dd" />
+
+
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
