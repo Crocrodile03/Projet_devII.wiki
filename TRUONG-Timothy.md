@@ -102,6 +102,10 @@ https://github.com/Crocrodile03/Projet_devII/wiki/LAMAND-Cyril#7-séance-2--avan
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commits* : J'ai essayé de garder un ensemble de commentaires de commit cohérent, indiquant si le commit était relatif à un ajout, un  fix ou autre.
+<img width=
+<img width="1005" height="75" alt="Screenshot_20" src="https://github.com/user-attachments/assets/8a32988a-07a9-4544-95ad-2b77e847e9e7" />
+<img width="974" height="86" alt="Screenshot_21" src="https://github.com/user-attachments/assets/d2b3cdda-2209-46dc-aaff-50fdf7a9a827" />
+
 - [*nombre de commits*](https://github.com/Crocrodile03/Projet_devII/graphs/contributors)  
 - *utilisation de branches*  : j'ai majoritairement utilisé la branche dev pour coder, à quelques exceptions près comme l'ajout des Exceptions que j'ai push dans la branche dédiée "error". 
 - *autres éléments pertinents*
