@@ -61,9 +61,11 @@ Utiliser :
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 
-<img width="1278" height="170" alt="Screenshot_5" src="https://github.com/user-attachments/assets/84669904-57b1-46cb-8d15-c999d9363b21" />
+<img width="892" height="218" alt="Screenshot_13" src="https://github.com/user-attachments/assets/94aa1980-3eb1-4c84-b727-daf350492b1a" />
+<img width="775" height="221" alt="Screenshot_14" src="https://github.com/user-attachments/assets/91b4336d-2aa5-4499-ac3b-cc8663caf4cd" />
 
-<img width="1073" height="358" alt="Screenshot_7" src="https://github.com/user-attachments/assets/ef33fcd1-a4a7-49fb-9350-f6e77e5688e5" />
+<img width="1033" height="532" alt="Screenshot_15" src="https://github.com/user-attachments/assets/2701c501-25e9-40fa-b15d-9bc8fe067a7d" />
+<img width="784" height="439" alt="Screenshot_16" src="https://github.com/user-attachments/assets/2f149b97-ce2d-41c9-b6df-df1c29be89d3" />
 
 
 ### 7. Séance 2 — Avancé
