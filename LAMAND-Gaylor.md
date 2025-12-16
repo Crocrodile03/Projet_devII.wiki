@@ -65,7 +65,14 @@ Nous utilisons différent(e)s listes/tuples pour gérée le nombre maximum de pl
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
 
-J'ai écrit les exceptions ```InvalidValueError``` et ```SubscriberConflictError```
+J'ai écrit les exceptions ```InvalidValueError```
+
+<img width="701" alt="image" src="https://github.com/user-attachments/assets/75a38f0b-a231-49f2-b8b4-fb370da7b058" />
+
+ et ```SubscriberConflictError```
+
+<img width="1315" alt="image" src="https://github.com/user-attachments/assets/3683545a-2c39-4ba2-847b-f26c0667d852" />
+
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
