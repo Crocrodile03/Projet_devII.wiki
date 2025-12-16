@@ -83,6 +83,10 @@ Utiliser :
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
+
+<img width="950" height="280" alt="Screenshot_17" src="https://github.com/user-attachments/assets/361e24fe-96cd-412f-9d2c-ab6fc1234c1f" />
+<img width="818" height="165" alt="Screenshot_18" src="https://github.com/user-attachments/assets/51026a4a-8d4a-49c9-b8af-b57e02a9513b" />
+
 *Deux tests unitaires pertinents.*  
 *→ Ajouter le lien GitHub correspondant.*
 
