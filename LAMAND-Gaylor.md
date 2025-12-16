@@ -142,4 +142,4 @@ J'ai pris mon temps pour comprendre le code en demandant aides aux autres du gro
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : 16/12/2025*
