@@ -75,7 +75,7 @@ Utiliser :
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+https://github.com/Crocrodile03/Projet_devII/wiki/LAMAND-Cyril#7-séance-2--avancé
 
 ---
 
