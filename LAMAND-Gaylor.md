@@ -32,7 +32,7 @@ L'ensemble du groupe a collaboré sur le diagramme UML, puis a été retravaille
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
+*→ Ajouter le lien GitHub correspondant.* => https://github.com/Crocrodile03/Projet_devII/commit/e1668fe675c0a141de669a0d4be519ee086ad669
 
 Definition de la classe Subscriber : 
 
@@ -47,7 +47,7 @@ Utilisation :
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+*→ Ajouter le lien GitHub correspondant.* => https://github.com/Crocrodile03/Projet_devII/commit/7e1079c5c08351a2dbf8575819d27644923dd975
 
 <img width="1825" alt="image" src="https://github.com/user-attachments/assets/ed688859-b023-4a65-8e58-9a98abb5181b" />
 
@@ -56,14 +56,14 @@ Utilisation :
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
+*→ Ajouter le lien GitHub correspondant.* => https://github.com/Crocrodile03/Projet_devII/commit/e1668fe675c0a141de669a0d4be519ee086ad669
 
 Nous utilisons différent(e)s listes/tuples pour gérée le nombre maximum de place simple ou spécial du parking, nombre de subscriber déjà inscrit.
 
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+*→ Ajouter le lien GitHub correspondant.* => https://github.com/Crocrodile03/Projet_devII/commit/464930b3148374c23ad861d4ba3e634bf0f99fbf
 
 J'ai écrit les exceptions ```InvalidValueError```
 
@@ -82,11 +82,10 @@ J'ai écrit les exceptions ```InvalidValueError```
 - *générateurs (hors property)*  
 - *décorateurs*  
 *→ Ajouter trois liens GitHub correspondant.*
-
 ---
 
 @staticmethod
-https://github.com/Crocrodile03/Projet_devII/blob/dev/main.py
+https://github.com/Crocrodile03/Projet_devII/commit/809e2ac1dd787cfdc6a50ab32e898e181037924e
 <img width="1006" alt="image" src="https://github.com/user-attachments/assets/dcd00b36-62f9-49a9-a7e3-472c275aa3dd" />
 
 
@@ -95,11 +94,12 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/main.py
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
+*→ Ajouter le lien GitHub correspondant.* https://github.com/Crocrodile03/Projet_devII/commit/52887d9dec9c20e1745a6fd3adde0ba64c22dfbc
 
-J'ai réaliser le test unitaires test_parking.py https://github.com/Crocrodile03/Projet_devII/blob/dev/test_parking.py
+J'ai réaliser le test unitaires test_parking.py
 
 Et les pre/post de ```subscribe``` et ```find_vehicule```
+
 <img width="1169" alt="image" src="https://github.com/user-attachments/assets/3d9f313c-7e31-4e67-b142-0bebc9e4e669" />
 
 <img width="1352" alt="image" src="https://github.com/user-attachments/assets/daba1bff-b421-494a-b727-ab8cf35ca918" />
@@ -113,7 +113,8 @@ Et les pre/post de ```subscribe``` et ```find_vehicule```
 *Expliquer votre apport dans le projet :*  
 - *en pratique*
 - *dans l’organisation*
-J'ai pris mon temps pour comprendre le code en demandant aides aux autres du groupes puis au fur et a mesure du temps j'ai pu avancer dans mes codes avec plus de confiances, on a eu beaucoup de discussion de groupe de comment avancer sur le projet et pour la répartition des tâches 
+
+J'ai pris mon temps pour comprendre le code en demandant de l'aides aux autres membres du groupes puis au fur et a mesure du temps j'ai pu avancer dans mes codes avec plus de confiances, on a eu beaucoup de discussion de groupe de comment avancer sur le projet et pour la répartition des tâches 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - **format de noms de commits** : J'explique ce que mes changement apportent/modifient
