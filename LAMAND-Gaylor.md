@@ -67,7 +67,7 @@ Nous utilisons différent(e)s listes/tuples pour gérée le nombre maximum de pl
 
 J'ai écrit les exceptions ```InvalidValueError```
 
-<img width="701" alt="image" src="https://github.com/user-attachments/assets/75a38f0b-a231-49f2-b8b4-fb370da7b058" />
+<img width="730" alt="image" src="https://github.com/user-attachments/assets/97cc24df-5762-4331-affe-cfb342748f25" />
 
  et ```SubscriberConflictError```
 
