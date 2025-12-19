@@ -55,7 +55,7 @@ https://github.com/Crocrodile03/Projet_devII/commit/6f632b50531f02044fbdaa28d84f
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 
-Dans le code j'ai fait un dictionnaire dans subscriber.py
+Dans le code j'ai fait un dictionnaire dans subscriber.p qui sert à stocké les données de voiture pour le fichier json.
 
 *→ Ajouter le lien GitHub correspondant.*
 https://github.com/Crocrodile03/Projet_devII/blob/parkingState/subscriber.py
