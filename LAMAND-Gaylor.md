@@ -116,10 +116,13 @@ Et les pre/post de ```subscribe``` et ```find_vehicule```
 J'ai pris mon temps pour comprendre le code en demandant aides aux autres du groupes puis au fur et a mesure du temps j'ai pu avancer dans mes codes avec plus de confiances, on a eu beaucoup de discussion de groupe de comment avancer sur le projet et pour la répartition des tâches 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
-- *format de noms de commits*  J'explique ce que mes changement apportent/modifient
-- *nombre de commits*  5
-- *utilisation de branches* J'ai principalement utilisé la branche dev puisque j'ai beaucoup retravaillé sur des codes déjà établit
-- *autres éléments pertinents* Je n'avais presque pas utilisé github auparavant, je suis très satisfaits du gain de connaissance que ce cours m'a appris dans cet outils 
+- **format de noms de commits** : J'explique ce que mes changement apportent/modifient
+
+<img width="2464" alt="image" src="https://github.com/user-attachments/assets/926ca7eb-2230-4068-8c9f-042aad838875" />
+
+- *nombre de commits*  12
+- *utilisation de branches* : J'ai principalement utilisé la branche dev puisque j'ai principalement travaillé sur des codes déjà établit
+- *autres éléments pertinents* : Je n'avais presque pas utilisé github auparavant, je suis très satisfaits du gain de connaissance que ce cours m'a appris dans cet outil
 
 ---
 
@@ -148,4 +151,4 @@ J'ai pris mon temps pour comprendre le code en demandant aides aux autres du gro
 
 ---
 
-*Dernière mise à jour : 16/12/2025*
+*Dernière mise à jour : 19/12/2025*
