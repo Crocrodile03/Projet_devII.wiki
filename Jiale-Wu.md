@@ -49,7 +49,8 @@ https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
 J'ai créer les property et setter dans la class parking des quatres dernier variables (tarif_abonnement, timeout_limit, timeout_subscriber et payment dont payement à été retiré par la suite).
 
 *→ Ajouter le lien GitHub correspondant.*
-https://github.com/Crocrodile03/Projet_devII/blob/main/classParking.py
+
+https://github.com/Crocrodile03/Projet_devII/commit/6f632b50531f02044fbdaa28d84f8e16155e2d53
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
