@@ -97,13 +97,23 @@ J'ai spécifié les méthodes generer_paiement et calculate_tarif.
 
 https://github.com/Crocrodile03/Projet_devII/blob/dev/parking.py
 
+https://github.com/Crocrodile03/Projet_devII/commit/7d6e08303740598ef9621d54147ce33fd4d10336
+
 *Deux tests unitaires pertinents.*  
 
-J'ai fait les premiers tests unitaire dans le fichier vehicule.py.
+J'ai fait les premiers tests unitaire dans le fichier vehicule.py et subscriber.py.
 
 *→ Ajouter le lien GitHub correspondant.*
 
 https://github.com/Crocrodile03/Projet_devII/blob/dev/test_vehicule.py
+
+https://github.com/Crocrodile03/Projet_devII/blob/dev/test_subscriber.py
+
+https://github.com/Crocrodile03/Projet_devII/commit/1ce3461d5b0c1167bc138b8514b676bda7884106
+
+https://github.com/Crocrodile03/Projet_devII/commit/7868bc5a4d6c57ccfdbf49f9ed0190601dbc55e6
+
+https://github.com/Crocrodile03/Projet_devII/commit/9c95e76b5e85e078051a480d9020f5f62ccdb0b3
 
 ---
 
