@@ -74,6 +74,15 @@ J'ai écrit les exceptions ```InvalidValueError```
 <img width="1315" alt="image" src="https://github.com/user-attachments/assets/3683545a-2c39-4ba2-847b-f26c0667d852" />
 
 
+Et j'ai utilisé de cette manière les exceptions :
+lien du commit : https://github.com/Crocrodile03/Projet_devII/commit/464930b3148374c23ad861d4ba3e634bf0f99fbf :
+
+Utilisation dans ```parking.py``` à la ligne 188, 202, 233 et dans ```subscriber.py``` ligne 44, 56, 68, 78, 89, 93, 95 
+
+
+
+
+
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 - *expressions régulières*  
@@ -152,4 +161,4 @@ J'ai pris mon temps pour comprendre le code en demandant de l'aides aux autres m
 
 ---
 
-*Dernière mise à jour : 19/12/2025*
+*Dernière mise à jour : 20/12/2025*
