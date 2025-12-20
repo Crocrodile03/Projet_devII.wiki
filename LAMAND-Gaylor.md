@@ -125,7 +125,7 @@ Et les pre/post de ```subscribe``` et ```find_vehicule```
 
 J'ai pris mon temps pour comprendre le code en demandant de l'aides aux autres membres du groupes puis au fur et a mesure du temps j'ai pu avancer dans mes codes avec plus de confiances, on a eu beaucoup de discussion de groupe de comment avancer sur le projet et pour la répartition des tâches 
 ### 10. Séance 3 — Git
-*Expliquer votre usage de Git :*  
+*Expliquer votre usage de Git :*  => https://github.com/Crocrodile03/Projet_devII/commits?author=Zarkrun
 - **format de noms de commits** : J'explique ce que mes changement apportent/modifient
 
 <img width="2464" alt="image" src="https://github.com/user-attachments/assets/926ca7eb-2230-4068-8c9f-042aad838875" />
