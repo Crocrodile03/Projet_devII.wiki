@@ -38,10 +38,11 @@ Après avoir fait le MVP, le groupe décide de changer l'UML pour que celui-ci s
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-Pour la partie base OO je me suis chargé de faire la classe Vehicule.
+Pour la partie base OO je me suis chargé de faire la classe Vehicule qui permert de suivre la voiture afin de calculer la durée de stationnement.
 
 *→ Ajouter le lien GitHub correspondant.*
-https://github.com/Crocrodile03/Projet_devII/blob/dev/classVehicule.py
+
+https://github.com/Crocrodile03/Projet_devII/blob/main/vehicule.py
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
@@ -58,7 +59,8 @@ https://github.com/Crocrodile03/Projet_devII/commit/6f632b50531f02044fbdaa28d84f
 Dans le code j'ai fait un dictionnaire dans subscriber.p qui sert à stocké les données de voiture pour le fichier json.
 
 *→ Ajouter le lien GitHub correspondant.*
-https://github.com/Crocrodile03/Projet_devII/blob/parkingState/subscriber.py
+
+https://github.com/Crocrodile03/Projet_devII/commit/68a6655a44aac200d2b752d2057f15ae9e977689
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
