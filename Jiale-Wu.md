@@ -60,6 +60,8 @@ Dans le code j'ai fait un dictionnaire dans subscriber.p qui sert à stocké les
 
 *→ Ajouter le lien GitHub correspondant.*
 
+https://github.com/Crocrodile03/Projet_devII/blob/main/subscriber.py
+
 https://github.com/Crocrodile03/Projet_devII/commit/68a6655a44aac200d2b752d2057f15ae9e977689
 
 ### 6. Séance 2 — Exception
