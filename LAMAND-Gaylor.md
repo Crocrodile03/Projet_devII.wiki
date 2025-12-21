@@ -77,7 +77,7 @@ J'ai écrit les exceptions ```InvalidValueError```
 Et j'ai utilisé de cette manière les exceptions :
 lien du commit : https://github.com/Crocrodile03/Projet_devII/commit/464930b3148374c23ad861d4ba3e634bf0f99fbf :
 
-Utilisation dans ```parking.py``` à la ligne 188, 202, 233 et dans ```subscriber.py``` ligne 44, 56, 68, 78, 89, 93, 95 
+Utilisation d'exceptions dans ```parking.py``` à la ligne 188, 202, 233 et dans ```subscriber.py``` ligne 44, 56, 68, 78, 89, 93, 95 
 
 
 
