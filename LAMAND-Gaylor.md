@@ -103,15 +103,19 @@ https://github.com/Crocrodile03/Projet_devII/commit/809e2ac1dd787cfdc6a50ab32e89
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.* https://github.com/Crocrodile03/Projet_devII/commit/52887d9dec9c20e1745a6fd3adde0ba64c22dfbc
+*→ Ajouter le lien GitHub correspondant.* 
 
 J'ai réaliser le test unitaires test_parking.py
 
-Et les pre/post de ```subscribe``` et ```find_vehicule```
+Et les pre/post de ```subscribe``` et ```generer_ticket_abonner```
+
+https://github.com/Crocrodile03/Projet_devII/commit/52887d9dec9c20e1745a6fd3adde0ba64c22dfbc
 
 <img width="1169" alt="image" src="https://github.com/user-attachments/assets/3d9f313c-7e31-4e67-b142-0bebc9e4e669" />
 
-<img width="1045" alt="image" src="https://github.com/user-attachments/assets/648e66dc-d217-42ea-a890-8cb0080581dd" />
+https://github.com/Crocrodile03/Projet_devII/commit/4bacaa43fd07d28eebacc793e7e0c78dc7561bb8 => ligne 396 dans ```parking.py```
+
+<img width="1388"  alt="image" src="https://github.com/user-attachments/assets/8066ea72-756f-4bbd-a0c2-ac4f1da223ea" />
 
 
 
@@ -162,4 +166,4 @@ J'ai pris mon temps pour comprendre le code en demandant de l'aides aux autres m
 
 ---
 
-*Dernière mise à jour : 20/12/2025*
+*Dernière mise à jour : 21/12/2025*
