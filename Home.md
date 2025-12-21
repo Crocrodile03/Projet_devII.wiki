@@ -18,10 +18,10 @@
 
 ## Validations individuelles
 
-- *[Validation Étudiant 1 – Cyril](./Validation_Etudiant1.md)*
-- *[Validation Étudiant 2 – Gaylor](./Validation_Etudiant2.md)*
-- *[Validation Étudiant 3 – Jiale](./Validation_Etudiant3.md)*
-- *[Validation Étudiant 4 – Timothy](./Validation_Etudiant4.md)*
+- *[Validation Étudiant 1 – Cyril](https://github.com/Crocrodile03/Projet_devII/wiki/LAMAND-Cyril)*
+- *[Validation Étudiant 2 – Gaylor](https://github.com/Crocrodile03/Projet_devII/wiki/LAMAND-Gaylor)*
+- *[Validation Étudiant 3 – Jiale](https://github.com/Crocrodile03/Projet_devII/wiki/Jiale-Wu)*
+- *[Validation Étudiant 4 – Timothy](https://github.com/Crocrodile03/Projet_devII/wiki/TRUONG-Timothy)*
 
 ---
 
