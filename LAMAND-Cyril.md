@@ -37,29 +37,37 @@ Nous avons tous travaillé de manière équitable sur le diagramme. Cela c'est f
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*
 *→ Ajouter le lien GitHub correspondant.*
+https://github.com/Crocrodile03/Projet_devII/tree/main
 
-#### Définir: 
-<img width="1655" height="606" alt="image" src="https://github.com/user-attachments/assets/59d19a90-8175-4754-8e78-8b03611aefea" />
+Classe ```Parking``` qui contient les voitures.
 
-#### Utiliser:
-<img width="1631" height="598" alt="image" src="https://github.com/user-attachments/assets/4e19568a-f191-470c-9995-9e73fac0e4e7" />
-<img width="1731" height="590" alt="image" src="https://github.com/user-attachments/assets/7d6d14e9-4374-4ac1-841b-242ea4167282" />
+    [5abdfa39716187d08fe5c16878a7b4c4b59ed608](https://github.com/Crocrodile03/Projet_devII/commit/5abdfa39716187d08fe5c16878a7b4c4b59ed608)
+
+    Description de la classe: 
+    - c'est la classe principale qui contient les véhicules parqués, c'est aussi elle qui gère la sortie et donc ses paiements
+    Instanciation dans la variable ```mon_parking```: ligne 31 du main.py.
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *→ Ajouter le lien GitHub correspondant.*
-<img width="669" height="987" alt="image" src="https://github.com/user-attachments/assets/95657f4b-3aaa-4b1f-bf36-b1bb72e34eee" />
 
+[fa0369b5ccda921c5eef30084ad4faf34ac1c509](https://github.com/Crocrodile03/Projet_devII/commit/fa0369b5ccda921c5eef30084ad4faf34ac1c509)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *→ Ajouter le lien GitHub correspondant.*
+
+https://github.com/Crocrodile03/Projet_devII/blob/main/parking.py
 
 Nous utilisons différents containers. Un container _tuple_ qui sert a stocker le nombre maximum de place d'un certain type(visiteur, électrique, handicapé, abonné) dans le parking, un autre _list_ qui est utilisé en parallèle pour le stockage du nombre de véhicule pour un type de place donné. Un contenair _list_ pour y stocker nos instances de Vehicule. Un autre contenair _list_ pour y stocker les payments.
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
+https://github.com/Crocrodile03/Projet_devII/commit/9e982ef76119a07d9b9e8ca4890dbab7a96820c8
+https://github.com/Crocrodile03/Projet_devII/commit/cf0cf42fe6405ae7dff461d317cb9a8a50062e2b
+https://github.com/Crocrodile03/Projet_devII/commit/f00a8dd4a4f595c177ed0eff23a7ef27c703ac98
+
 J'ai rédigé l'exeption ```CapacityError```, ```CapacityFullError```
 <img width="691" height="195" alt="image" src="https://github.com/user-attachments/assets/cb7b1780-48e5-442c-b8ba-cf0e0581f8d3" />
 <img width="1139" height="175" alt="image" src="https://github.com/user-attachments/assets/8bf3a7eb-8734-4bb2-80de-ede2fca267a6" />
@@ -75,6 +83,7 @@ J'ai rédigé l'exeption ```CapacityError```, ```CapacityFullError```
 *→ Ajouter trois liens GitHub correspondant.*
 
 J'utilise des lambda pour la gestion d'erreur avec l'interface graphique:
+https://github.com/Crocrodile03/Projet_devII/commit/e5456da6939eb876295ffb1dce6d631f17e5f4ae
 <img width="1079" height="101" alt="image" src="https://github.com/user-attachments/assets/98377e92-f7f8-4b17-bc27-0cff9ca49b8a" />
 
 Nous utilisons des expressions régulières. Nous nous sommes rendu compte que nous faisions souvent la même boucle pour retrouver un véhicule et on a donc décidé de mettre une méthode pour ça :
@@ -82,6 +91,8 @@ Nous utilisons des expressions régulières. Nous nous sommes rendu compte que n
 <img width="1085" height="256" alt="image" src="https://github.com/user-attachments/assets/07848af4-7722-4255-89ad-abcc66d3fca3" />
 
 On a aussi mis des décorateurs :
+https://github.com/Crocrodile03/Projet_devII/commit/90a3deffde4db996607be2f1ac16cfbef17b0f65
+
 <img width="1037" height="209" alt="image" src="https://github.com/user-attachments/assets/a3921c26-7e14-42af-b996-54a7344b3ba8" />
 <img width="693" height="113" alt="image" src="https://github.com/user-attachments/assets/02b26559-4661-458e-a1cb-5deea25f9eab" />
  
@@ -93,12 +104,18 @@ On a aussi mis des décorateurs :
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*
-<img width="1047" height="210" alt="image" src="https://github.com/user-attachments/assets/96cb75a3-a409-4070-8a00-7b097e07df7a" />
-<img width="854" height="290" alt="image" src="https://github.com/user-attachments/assets/446725a1-614a-4443-953a-dc9ea8fc420d" />
+
+https://github.com/Crocrodile03/Projet_devII/commit/9e982ef76119a07d9b9e8ca4890dbab7a96820c8#diff-e455e0ce7f6eb69698a7a4b12d3c6ec14a0fadc485d71a88baa1544340404463
+
+ligne 122-127 PRE/POST alert_capacity_full
+ligne 173-180 PRE/POST vehicule_entry
 
 *Deux tests unitaires pertinents.*  
 *→ Ajouter le lien GitHub correspondant.*
 
+https://github.com/Crocrodile03/Projet_devII/commit/7868bc5a4d6c57ccfdbf49f9ed0190601dbc55e6
+
+Nous avons rédigé les tests unitaire en groupe, je n'ai donc malheureusement pas de commits direct personnel
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
@@ -113,9 +130,13 @@ Je donnais les objectifs de chaque semaine, donc ce que on devait avoir fait au 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commits*
-J'ai essayé de faire des commits clairs (donc je précise si c'est un ajout, une modification, une retrait)
+J'ai essayé de faire des commits clairs (donc je précise si c'est un ajout, une modification, une retrait) :
+
+https://github.com/Crocrodile03/Projet_devII/commits/dev/?author=Crocrodile03
 - *nombre de commits*
-J'ai fait commits
+J'ai fait commits 27 (21/12/2025) :
+https://github.com/Crocrodile03/Projet_devII/graphs/contributors
+
 - *utilisation de branches*
 Nous travaillons sur des branches personnels qu'on merge toute les semaines sur le dev et puis sur le main une fois que nous devions présenter
 - *autres éléments pertinents*
@@ -126,20 +147,26 @@ Nous avons parfois du gérer quelques conflits mineur au début car nous travail
 
 *Lister et expliquer, avec liens github, les éléments valorisants, par exemple:*  
 - *Quantité de travail exceptionnelle*  
-- *Qualité du travail remarquable*  
+- *Qualité du travail remarquable*
+    - Nous avons fait en sorte de crée un ticket (fichier pdf qui est ouvert une fois qu'il y a un paiement à effectuer.
 - *Concepts avancés bien utilisés*  
-- *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
-- *Explications claires et structurées*  
+- *Réalisation particulièrement intéressante* → *ajouter lien GitHub*
+- *Explications claires et structurées* 
+    - Nous avons décrit chacune de nos fonctionnalités avec de la docstring: https://github.com/Crocrodile03/Projet_devII/blob/main/parking.py 
 - *Description sous forme de User Story*
+    - Nous avons travailler sous forme de EPIC/US: https://github.com/users/Crocrodile03/projects/2/views/6
 
 ### *Exemples supplémentaires possibles :*
 - *Application communiquant via des sockets*  
 - *Application exploitant une base de données*  
 - *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
 - *Programmation concurrente*  
-- *Packaging complet d’une application (exécutable autonome)*  
-- *Mise en place d’un système de logs adéquat*  
-- *Workflow collaboratif Git (branches parallèles)*  
+- *Packaging complet d’une application (exécutable autonome)*
+- *Mise en place d’un système de logs adéquat*
+    - Nous avons un système de logs dans notre application pour monter à l'utilisateur que les fonctionnalités se sont correctement effectuée ou justement qu'elles ne se sont pas effectuées correctement. Nous avons essayé d'utilisé des termes simple vu que notre client n'est pas un habitué de la technologie.
+
+- *Workflow collaboratif Git (branches parallèles)*
+    - Nous avons travaillé avec plusieurs branches et un branch dev qui rejoint nos branches personnels 
 - *Automatisation d’étapes DevOps (CI/CD)*  
 - *Pipeline avec GitHub Actions*  
 - *Script automatisant des tâches système*
