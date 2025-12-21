@@ -70,7 +70,7 @@ https://github.com/Crocrodile03/Projet_devII/commit/68a6655a44aac200d2b752d2057f
 Pour les exceptions j'ai fait MissingVehiculeError et InvalidTypeError.
 
 *→ Ajouter le lien GitHub correspondant.*
-https://github.com/Crocrodile03/Projet_devII/blob/dev/exception.py
+https://github.com/Crocrodile03/Projet_devII/blob/main/exception.py
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -95,7 +95,7 @@ https://github.com/Crocrodile03/Projet_devII/wiki/LAMAND-Cyril#7-s%C3%A9ance-2--
 
 J'ai spécifié les méthodes generer_paiement et calculate_tarif.
 
-https://github.com/Crocrodile03/Projet_devII/blob/dev/parking.py
+https://github.com/Crocrodile03/Projet_devII/blob/main/parking.py
 
 https://github.com/Crocrodile03/Projet_devII/commit/7d6e08303740598ef9621d54147ce33fd4d10336
 
@@ -105,9 +105,9 @@ J'ai fait les premiers tests unitaire dans le fichier vehicule.py et subscriber.
 
 *→ Ajouter le lien GitHub correspondant.*
 
-https://github.com/Crocrodile03/Projet_devII/blob/dev/test_vehicule.py
+https://github.com/Crocrodile03/Projet_devII/blob/main/test_vehicule.py
 
-https://github.com/Crocrodile03/Projet_devII/blob/dev/test_subscriber.py
+https://github.com/Crocrodile03/Projet_devII/blob/main/test_subscriber.py
 
 https://github.com/Crocrodile03/Projet_devII/commit/1ce3461d5b0c1167bc138b8514b676bda7884106
 
