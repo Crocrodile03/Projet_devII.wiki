@@ -37,15 +37,14 @@ Nous avons tous travaillé de manière équitable sur le diagramme. Cela c'est f
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*
 *→ Ajouter le lien GitHub correspondant.*
-https://github.com/Crocrodile03/Projet_devII/tree/main
+https://github.com/Crocrodile03/Projet_devII/blob/main/parking.py
 
 Classe ```Parking``` qui contient les voitures.
+[5abdfa39716187d08fe5c16878a7b4c4b59ed608](https://github.com/Crocrodile03/Projet_devII/commit/5abdfa39716187d08fe5c16878a7b4c4b59ed608)
 
-    [5abdfa39716187d08fe5c16878a7b4c4b59ed608](https://github.com/Crocrodile03/Projet_devII/commit/5abdfa39716187d08fe5c16878a7b4c4b59ed608)
-
-    Description de la classe: 
-    - c'est la classe principale qui contient les véhicules parqués, c'est aussi elle qui gère la sortie et donc ses paiements
-    Instanciation dans la variable ```mon_parking```: ligne 31 du main.py.
+Description de la classe: 
+- c'est la classe principale qui contient les véhicules parqués, c'est aussi elle qui gère la sortie et donc ses paiements
+Instanciation dans la variable ```mon_parking```: ligne 31 du main.py.
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
