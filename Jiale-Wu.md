@@ -162,4 +162,4 @@ Dans l'organisation, je rappel certains tâches encore à faire (dans le cas si 
 
 ---
 
-*Dernière mise à jour : 08/12/25*
+*Dernière mise à jour : 20/12/25*
