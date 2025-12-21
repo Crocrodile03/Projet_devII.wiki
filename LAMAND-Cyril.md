@@ -63,9 +63,13 @@ Nous utilisons différents containers. Un container _tuple_ qui sert a stocker l
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
+
 https://github.com/Crocrodile03/Projet_devII/commit/9e982ef76119a07d9b9e8ca4890dbab7a96820c8
+
 https://github.com/Crocrodile03/Projet_devII/commit/cf0cf42fe6405ae7dff461d317cb9a8a50062e2b
+
 https://github.com/Crocrodile03/Projet_devII/commit/f00a8dd4a4f595c177ed0eff23a7ef27c703ac98
+
 
 J'ai rédigé l'exeption ```CapacityError```, ```CapacityFullError```
 <img width="691" height="195" alt="image" src="https://github.com/user-attachments/assets/cb7b1780-48e5-442c-b8ba-cf0e0581f8d3" />
