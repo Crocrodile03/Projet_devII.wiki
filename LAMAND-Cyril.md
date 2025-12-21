@@ -11,8 +11,11 @@ Lamand Cyril
 
 ### 1. Séance 1 — Cahier des charges
 *Quelles parties du cahier des charges avez-vous rédigées ?*
-J'ai rédigé le premier jet du cahier des charges. 
+
+J'ai rédigé le premier jet du cahier des charges.
+
 *Les avez-vous relues, complétées et corrigées ?*
+
 J'ai ensuite relu avec les autres les différentes versions au fur et à mesure qu'elles ont été faites.
 *(Contenu et qualité suffisants.)*
 
@@ -22,7 +25,9 @@ J'ai ensuite relu avec les autres les différentes versions au fur et à mesure 
 
 ### 2. Séance 1 — Diagramme UML
 *À quelles parties du diagramme de classes avez-vous collaboré ?*
+
 Nous avons tous travaillé de manière équitable sur le diagramme. Cela c'est fait plusieurs discussions. Nous avons aussi dû faire le changer en cours de route parce que nous avons décider de code un peu différemment.
+
 *(Contenu et qualité suffisants.)*
 
 ---
@@ -32,6 +37,7 @@ Nous avons tous travaillé de manière équitable sur le diagramme. Cela c'est f
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*
 *→ Ajouter le lien GitHub correspondant.*
+
 #### Définir: 
 <img width="1655" height="606" alt="image" src="https://github.com/user-attachments/assets/59d19a90-8175-4754-8e78-8b03611aefea" />
 
@@ -48,6 +54,7 @@ Nous avons tous travaillé de manière équitable sur le diagramme. Cela c'est f
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *→ Ajouter le lien GitHub correspondant.*
+
 Nous utilisons différents containers. Un container _tuple_ qui sert a stocker le nombre maximum de place d'un certain type(visiteur, électrique, handicapé, abonné) dans le parking, un autre _list_ qui est utilisé en parallèle pour le stockage du nombre de véhicule pour un type de place donné. Un contenair _list_ pour y stocker nos instances de Vehicule. Un autre contenair _list_ pour y stocker les payments.
 
 ### 6. Séance 2 — Exception
