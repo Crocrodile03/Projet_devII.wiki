@@ -10,30 +10,30 @@ TRUONG Timothy
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Quelles parties du cahier des charges avez-vous rédigées ?*  
+*Rédaction et relecture du cahier des charges.*
 
-Je n'ai pas rédiger le cahier des charges.
-
-*Les avez-vous relues, complétées et corrigées ?*  
-
-Je l'ai entièrement relus et apporté quelques modifications de syntaxe.
+Je n'ai pas participer à la rédaction principale du cahier des charges,
+Je l'ai cependant entièrement relus et j'ai apporté quelques modifications.
 
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
+*Réalisation du Diagramme UML*  
 
 Le groupe dans son entièreté à collaboré pour la réalisation du diagramme UML.
+Nous apportions des idées et quand cela a été nécessaire, corrigions le diagramme avec la version actuelle du code, j'ai pu notamment le réaliser sur diagramm.app.
 
-*(Contenu et qualité suffisants.)*
 
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
+
+https://github.com/Crocrodile03/Projet_devII/commits?author=Bistouflere
+
 *Principes orienté-objet : définir, instancier et utiliser.*  
 *→ Ajouter le lien GitHub correspondant.*
 
@@ -96,19 +96,18 @@ https://github.com/Crocrodile03/Projet_devII/wiki/LAMAND-Cyril#7-séance-2--avan
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  : rédaction de code pour plusieurs classes et leurs méthodes, j'ai souvent coder une base pour que mon groupe puisse y voir plus clair dans l'organisation ou la syntaxe du code
+- *en pratique*  : rédaction de code pour plusieurs classes et leurs méthodes, j'ai pu coder une base pour que mon groupe puisse y voir plus clair dans l'organisation ou la syntaxe du code ensuite j'ai pu travailler sur les fonctionnalités que mon groupe ne faisaient pas.
 - *dans l’organisation* : j'ai participé au réunions de groupe, l'organisation se faisait un peu d'elle même
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commits* : J'ai essayé de garder un ensemble de commentaires de commit cohérent, indiquant si le commit était relatif à un ajout, un  fix ou autre.
-<img width=
 <img width="1005" height="75" alt="Screenshot_20" src="https://github.com/user-attachments/assets/8a32988a-07a9-4544-95ad-2b77e847e9e7" />
 <img width="974" height="86" alt="Screenshot_21" src="https://github.com/user-attachments/assets/d2b3cdda-2209-46dc-aaff-50fdf7a9a827" />
 
 - [*nombre de commits*](https://github.com/Crocrodile03/Projet_devII/graphs/contributors)  
 - *utilisation de branches*  : j'ai majoritairement utilisé la branche dev pour coder, à quelques exceptions près comme l'ajout des Exceptions que j'ai push dans la branche dédiée "error". 
-- *autres éléments pertinents*
+
 
 ---
 
@@ -137,4 +136,4 @@ https://github.com/Crocrodile03/Projet_devII/wiki/LAMAND-Cyril#7-séance-2--avan
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : [04-01-26]*
